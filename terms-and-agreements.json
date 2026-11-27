@@ -5,7 +5,7 @@
       "key": "tos",
       "title": "SOLIA Terms of Service",
       "version": "1.0",
-      "updated": "2026-11-16",
+      "updated": "2026-11-27",
       "status": "Draft for test-cohort review. Not approved for public launch while [OPERATOR LEGAL NAME] remains unresolved.",
       "blocks": [
         {
@@ -14,11 +14,11 @@
         },
         {
           "kind": "p",
-          "text": "SOLIA (the \"App\" or \"Service\") is a personal life-planning application. You plan your days and weeks, track workouts, meals and sleep, talk to SOLIA, the app's assistant, receive AI-generated coaching reports, workouts, food plans, scores and rankings, and connect with other people."
+          "text": "SOLIA (the \"App\" or the \"Service\") is a personal system for running your life. You tell SOLIA, the app's assistant, who you are, what you want and the facts of your life. SOLIA builds a Profile of you, decides what you should work on, puts it in your plan, checks that it happened, grades it, and reports back to you. The Service also includes a schedule, tasks, fitness and nutrition tools, food plans, scores and rankings, and social features."
         },
         {
           "kind": "p",
-          "text": "The Service is operated by SOLIA (\"we\", \"us\"), currently an unincorporated business operated by [OPERATOR LEGAL NAME], based in Ontario, Canada. We plan to incorporate; when that happens, these Terms (and your data) will be assigned to the incorporated entity, and we will notify you and update these Terms. Contact: legal@getsolia.com."
+          "text": "The Service is operated by SOLIA (\"we\", \"us\"), currently an unincorporated business operated by [OPERATOR LEGAL NAME], based in Ontario, Canada. We plan to incorporate. When that happens, these Terms and your data will be assigned to the incorporated entity, and we will notify you and update these Terms. Contact: legal@getsolia.com."
         },
         {
           "kind": "p",
@@ -30,43 +30,55 @@
         },
         {
           "kind": "p",
-          "text": "You must be at least 16 years old to use SOLIA. By creating an account you represent that you are 16 or older and that the birthdate you provide is accurate. We may suspend or delete accounts we reasonably believe belong to users under 16."
+          "lead": "Age.",
+          "text": "You must be at least 18 years old to use SOLIA. By agreeing you confirm that you are 18 or older and that the birthdate you give is accurate. We may suspend or delete an account we reasonably believe belongs to someone under 18."
         },
         {
           "kind": "p",
-          "text": "If you are under the age of majority where you live (for example, 18 in Ontario), you may buy a subscription or usage credits only with the permission of a parent or guardian, who is then responsible for the purchase."
+          "lead": "Where you live.",
+          "text": "SOLIA is offered only to people who live in Canada or the United States. Do not use the Service from anywhere else."
+        },
+        {
+          "kind": "p",
+          "lead": "Age of majority.",
+          "text": "If you are under the age of majority where you live (it is 19 in some provinces and states), you may buy a subscription or usage credits only with the permission of a parent or guardian, who is then responsible for the purchase."
         },
         {
           "kind": "h",
           "text": "3. Your account"
         },
         {
-          "kind": "li",
-          "text": "You are responsible for the accuracy of the information you provide and for activity that occurs under your account."
-        },
-        {
-          "kind": "li",
-          "text": "Sign-in is provided through Apple, Google, or an email and password. When you sign in on a new device we may email you a verification code. Keep your sign-in method secure; we are not liable for losses caused by unauthorized use of your credentials."
-        },
-        {
-          "kind": "li",
-          "text": "One account per person. Do not impersonate others or misrepresent your identity in your username or profile. We limit how many accounts can be set up from one device and from one sign-in identity, and how often onboarding can be retried, as described in the Privacy Policy; we may refuse setup when a limit is reached."
-        },
-        {
-          "kind": "li",
-          "text": "You can begin onboarding before you create an account. Your answers are kept on your device and move into your account when you sign up."
-        },
-        {
-          "kind": "li",
-          "text": "Usernames are subject to availability and our naming rules; we may reclaim usernames that violate these Terms."
-        },
-        {
-          "kind": "h",
-          "text": "4. License"
+          "kind": "p",
+          "lead": "Accuracy.",
+          "text": "You are responsible for the accuracy of the information you give us and for everything that happens under your account."
         },
         {
           "kind": "p",
-          "text": "We grant you a personal, limited, non-exclusive, non-transferable, revocable license to use the App on devices you own or control, for your personal, non-commercial use, subject to these Terms and (for iOS) the Apple App Store Usage Rules. All rights not expressly granted are reserved. The App, including its design, code, branding, and content we create, belongs to SOLIA or its licensors."
+          "lead": "Signing in.",
+          "text": "You sign in through Apple, Google, or an email and password. When you sign in on a new device we may email you a verification code. Keep your sign-in method secure. We are not liable for losses caused by unauthorized use of your credentials."
+        },
+        {
+          "kind": "p",
+          "lead": "One account per person.",
+          "text": "Do not impersonate anyone or misrepresent who you are in your username or profile. Usernames are subject to availability and our naming rules, and we may reclaim one that breaks these Terms."
+        },
+        {
+          "kind": "p",
+          "lead": "Before you have an account.",
+          "text": "Onboarding begins with a conversation with SOLIA, which you can have before you create an account. What you say in it is sent to our servers and to our AI providers so that SOLIA can answer, and it is held against your phone, not against your name. If you do not create an account, it is deleted after 7 days. When you create an account, it moves into that account."
+        },
+        {
+          "kind": "p",
+          "lead": "Limits on new accounts.",
+          "text": "We limit how many onboarding conversations and accounts can be started from one phone and from one sign-in identity, as described in the Privacy Policy. We may refuse setup when a limit is reached."
+        },
+        {
+          "kind": "h",
+          "text": "4. Licence"
+        },
+        {
+          "kind": "p",
+          "text": "We grant you a personal, limited, non-exclusive, non-transferable, revocable licence to use the App on devices you own or control, for your personal, non-commercial use, subject to these Terms and, on iOS, the Apple App Store Usage Rules. All rights not expressly granted are reserved. The App, including its design, code, branding and the content we create, belongs to SOLIA or its licensors."
         },
         {
           "kind": "p",
@@ -74,24 +86,27 @@
         },
         {
           "kind": "h",
-          "text": "5. AI features — important disclosure"
+          "text": "5. AI features"
         },
         {
           "kind": "p",
-          "text": "Much of SOLIA is generated by artificial intelligence (\"AI\"), including:"
+          "text": "Much of SOLIA is produced by artificial intelligence (\"AI\"). That includes:"
         },
         {
           "kind": "li",
-          "lead": "SOLIA,",
-          "text": "the assistant you speak or type to, which can read and change your schedule, Templates, targets, alerts, to-dos and tasks;"
+          "text": "SOLIA, the assistant you speak or type to, and everything it says to you;"
         },
         {
           "kind": "li",
-          "text": "your onboarding report and first weekly plan;"
+          "text": "your Profile, SOLIA's analysis of you, and the questions SOLIA asks you;"
         },
         {
           "kind": "li",
-          "text": "coaching reports, the Coach's guidance on your Home dashboard, scores, grades, trends, current-status summaries and targets;"
+          "text": "SOLIA's decisions: your Focus for the week and the day, the targets and dates it sets for your goals, the plan it places in your schedule, and the tasks it writes for you;"
+        },
+        {
+          "kind": "li",
+          "text": "coaching reports, the Coach's guidance through the day, scores, grades, trends, current-status summaries and targets;"
         },
         {
           "kind": "li",
@@ -103,207 +118,301 @@
         },
         {
           "kind": "li",
-          "text": "meal-photo recognition and nutrition estimates for barcodes and custom foods."
+          "text": "meal-photo recognition, and nutrition estimates for barcodes and custom foods."
         },
         {
           "kind": "p",
-          "text": "The AI providers we use, and what they receive, are listed in the Privacy Policy. You acknowledge that:"
-        },
-        {
-          "kind": "li",
-          "text": "AI outputs are automated predictions. They can be inaccurate, incomplete, out of date or unsuitable for you, and can change from day to day for similar inputs."
-        },
-        {
-          "kind": "li",
-          "text": "AI outputs are not professional advice of any kind — not medical, nutritional, dietetic, fitness-training, psychological, financial, or legal advice."
-        },
-        {
-          "kind": "li",
-          "text": "Food plans search the web for you for current grocery prices. Those results come from third-party websites we do not control, and prices are estimates that may not match what a store charges."
-        },
-        {
-          "kind": "li",
-          "text": "Scores, grades, ranks and match results are for motivation and entertainment. They are not assessments of your worth, health or abilities."
-        },
-        {
-          "kind": "li",
-          "text": "You should review AI output before relying on it. You remain solely responsible for your decisions and for what you do in the real world."
-        },
-        {
-          "kind": "h",
-          "text": "6. What SOLIA does automatically"
+          "text": "The AI providers we use, and what each receives, are listed in the Privacy Policy. By using the Service you accept the following."
         },
         {
           "kind": "p",
-          "text": "Some features act on your account without a separate request each time:"
-        },
-        {
-          "kind": "li",
-          "lead": "SOLIA",
-          "text": "carries out what you ask, such as adding, moving or deleting schedule blocks, editing your Templates, and creating or completing to-dos. Check that it understood you; you can edit or undo the result."
-        },
-        {
-          "kind": "li",
-          "lead": "Coaching reports",
-          "text": "are generated on a schedule for subscribers (daily, weekly and for longer periods). A report can adjust your upcoming plan, to-dos, exercise targets and nutrition targets. You can change anything it sets."
-        },
-        {
-          "kind": "li",
-          "lead": "The Coach",
-          "text": "looks at a subscriber's day automatically, several times a day, and writes short guidance on the Home dashboard and in that day's chat with SOLIA. It does not change your schedule by itself."
-        },
-        {
-          "kind": "li",
-          "lead": "Generated workouts",
-          "text": "can set starting targets for the exercises they include."
-        },
-        {
-          "kind": "li",
-          "lead": "Food plans",
-          "text": "save the recipes they create to your private recipe library, and allergies or dietary restrictions you mention while planning, including for people in your household, are added to your Nutrition settings, where you can edit them."
-        },
-        {
-          "kind": "li",
-          "lead": "Ranked",
-          "text": "enters subscribers into daily matches automatically (see section 11)."
-        },
-        {
-          "kind": "li",
-          "lead": "Usage credits",
-          "text": "are used automatically, without asking each time, once you reach a usage limit (see sections 15 and 16)."
-        },
-        {
-          "kind": "li",
-          "lead": "Your upcoming days:",
-          "text": "if you do not have a subscription, or while coaching reports are paused (section 15), SOLIA still fills your upcoming days from your Templates, including each night's sleep, without a coaching report. A day you have edited or cleared is left as it is."
-        },
-        {
-          "kind": "h",
-          "text": "7. Health and fitness"
+          "lead": "AI can be wrong.",
+          "text": "AI output is an automated prediction. It can be inaccurate, incomplete, out of date or unsuitable for you, and it can differ from one day to the next for similar inputs. Review it before you rely on it."
         },
         {
           "kind": "p",
-          "text": "The Service includes fitness, nutrition, food-plan, sleep, and body-weight features. SOLIA is not a medical device and provides no medical advice. The full Health & Fitness Disclaimer is part of these Terms. In short: consult a qualified professional before beginning or changing an exercise or nutrition program; stop any activity that causes pain or distress; check every recipe and ingredient label for allergens yourself; do not use the Service to manage a medical condition or an eating disorder; calorie, macro and price figures are estimates. If you are in crisis or experiencing a medical emergency, contact local emergency services — the Service is not monitored and cannot help you."
+          "lead": "Not professional advice.",
+          "text": "AI output is not medical, nutritional, dietetic, fitness-training, psychological, financial or legal advice. SOLIA is not a doctor, a therapist, a dietitian, a trainer, a financial adviser or a lawyer."
+        },
+        {
+          "kind": "p",
+          "lead": "SOLIA's analysis of you is an opinion.",
+          "text": "Your Profile and SOLIA's analysis are its reading of what you told it and what your records show. They can be wrong, and you can correct or delete them (section 7)."
+        },
+        {
+          "kind": "p",
+          "lead": "Scores and ranks.",
+          "text": "Scores, grades, ranks and match results are for motivation. They are not an assessment of your worth, your health or your abilities."
+        },
+        {
+          "kind": "p",
+          "lead": "Web search.",
+          "text": "Food plans search the web for current grocery prices. Those results come from third-party websites we do not control, and prices are estimates that may not match what a store charges."
+        },
+        {
+          "kind": "p",
+          "lead": "You stay responsible.",
+          "text": "You remain solely responsible for your decisions and for what you do in the real world."
         },
         {
           "kind": "h",
-          "text": "8. Food plans, recipes and grocery lists"
+          "text": "6. What SOLIA decides and does for you"
+        },
+        {
+          "kind": "p",
+          "text": "SOLIA is built to decide, not only to suggest. Some of what it does changes your account without a separate request each time."
+        },
+        {
+          "kind": "p",
+          "lead": "SOLIA decides your plan.",
+          "text": "From your Profile, your goals and your records, SOLIA decides what you should work on (your \"Focus\"), sets the target and date for each goal, and places blocks, tasks, workout targets and nutrition targets in your plan. Each decision shows its reasons and the facts it rests on."
+        },
+        {
+          "kind": "p",
+          "lead": "You can talk it through and override it.",
+          "text": "You can discuss any decision with SOLIA. SOLIA changes a decision when you give it a new fact. You can also override a decision, and SOLIA records that you did. You can edit or remove anything SOLIA places in your plan."
+        },
+        {
+          "kind": "p",
+          "lead": "SOLIA carries out what you ask.",
+          "text": "When you ask, SOLIA adds, moves or deletes schedule blocks, edits your Templates, and creates or completes tasks. Check that it understood you. You can edit or undo the result."
+        },
+        {
+          "kind": "p",
+          "lead": "Coaching reports.",
+          "text": "Reports are generated on a schedule (daily, weekly and for longer periods). A report can adjust your upcoming plan, tasks, exercise targets and nutrition targets."
+        },
+        {
+          "kind": "p",
+          "lead": "The Coach.",
+          "text": "The Coach looks at your day automatically, several times a day, and writes short guidance on your Home dashboard and in that day's chat with SOLIA. The Coach does not change your schedule."
+        },
+        {
+          "kind": "p",
+          "lead": "SOLIA's questions.",
+          "text": "SOLIA may ask you a question of its own, usually one a day, to learn something it needs. You can answer it or dismiss it."
+        },
+        {
+          "kind": "p",
+          "lead": "Generated workouts.",
+          "text": "A generated workout can set starting targets for the exercises in it."
+        },
+        {
+          "kind": "p",
+          "lead": "Food plans.",
+          "text": "A food plan saves the recipes it creates to your private recipe library. Allergies or dietary restrictions you mention while planning, including for people in your household, are added to your Nutrition settings, where you can edit them."
+        },
+        {
+          "kind": "p",
+          "lead": "Ranked.",
+          "text": "Subscribers are entered into daily Ranked matches automatically (section 12)."
+        },
+        {
+          "kind": "p",
+          "lead": "Usage credits.",
+          "text": "Once you reach a usage limit, usage credits you hold are used automatically, without asking each time (sections 16 and 17)."
+        },
+        {
+          "kind": "p",
+          "lead": "If you say something that sounds like a crisis.",
+          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA does not discuss it. It gives one fixed answer that points you to emergency help, and for the next 48 hours it plans and coaches more gently. Nobody at SOLIA is alerted and nobody is contacted. SOLIA is not a crisis service (section 8)."
+        },
+        {
+          "kind": "h",
+          "text": "7. Your Profile"
+        },
+        {
+          "kind": "p",
+          "lead": "What it is.",
+          "text": "Your Profile is what SOLIA knows about you, in categories, written from your answers and your records. It covers sensitive subjects, including your physical and mental health, your beliefs, your political views, your money and the people in your life. It also holds SOLIA's own analysis of you."
+        },
+        {
+          "kind": "p",
+          "lead": "You choose what to answer.",
+          "text": "You can skip any question SOLIA asks, apart from the few facts it needs to make a plan at all. A category you say nothing about stays empty."
+        },
+        {
+          "kind": "p",
+          "lead": "See it, correct it, delete it.",
+          "text": "You can read your Profile in the app, correct any statement in it, and delete any category or the whole Profile. Deleting a category deletes every stored version of it and the answers it was written from. A correction is used from your next coaching report."
+        },
+        {
+          "kind": "p",
+          "lead": "Who sees it.",
+          "text": "Only you. No other user can see your Profile, it is never shown in social features, on Ranked or in a shared report, and no Profile text is ever put in a notification."
+        },
+        {
+          "kind": "p",
+          "lead": "How it is used.",
+          "text": "SOLIA, the coaching reports, the Coach and the planner read your Profile to decide and to coach. It is sent to our AI providers for that purpose, as the Privacy Policy describes."
+        },
+        {
+          "kind": "p",
+          "lead": "Things SOLIA notices about your health.",
+          "text": "SOLIA may point out a pattern in what you record and suggest that you see a doctor or a therapist. That is an observation. It is not a diagnosis, a screening or a treatment, and SOLIA can be wrong or miss something. Never wait on SOLIA before seeking care."
+        },
+        {
+          "kind": "h",
+          "text": "8. Health and fitness"
+        },
+        {
+          "kind": "p",
+          "text": "The Service includes fitness, nutrition, food-plan, sleep and body-weight features, and SOLIA's coaching can touch on your health and your state of mind. SOLIA is not a medical device and gives no medical advice. The full Health & Fitness Disclaimer is part of these Terms. In short:"
         },
         {
           "kind": "li",
-          "text": "Food plans are generated from what you tell us when you set one up (household, budget, shopping area, stores, kitchen equipment, pantry, restrictions and preferences) and from your logged data. A subscriber can generate one plan for each week and revise it, within the usage limits in section 15."
+          "text": "talk to a qualified professional before you start or change an exercise or nutrition program;"
         },
         {
           "kind": "li",
-          "lead": "Allergies:",
+          "text": "stop any activity that causes pain or distress;"
+        },
+        {
+          "kind": "li",
+          "text": "check every recipe and ingredient label for allergens yourself;"
+        },
+        {
+          "kind": "li",
+          "text": "do not use the Service to manage a medical condition or an eating disorder;"
+        },
+        {
+          "kind": "li",
+          "text": "treat calorie, macro and price figures as estimates."
+        },
+        {
+          "kind": "p",
+          "lead": "Emergencies.",
+          "text": "The Service is not monitored and cannot help you in an emergency. If you are in crisis or having a medical emergency, contact your local emergency services (911 in Canada and the United States), or call or text 988 for suicide crisis support."
+        },
+        {
+          "kind": "h",
+          "text": "9. Food plans, recipes and grocery lists"
+        },
+        {
+          "kind": "p",
+          "lead": "How a plan is made.",
+          "text": "A food plan is generated from what you tell us when you set one up (household, budget, shopping area, stores, kitchen equipment, pantry, restrictions and preferences) and from your logged data. You can generate one plan for each week and revise it, within the usage limits in section 16."
+        },
+        {
+          "kind": "p",
+          "lead": "Allergies.",
           "text": "AI can miss or misidentify allergens and can suggest a recipe that conflicts with a restriction you entered. Never rely on SOLIA to keep you, or anyone you cook for, away from a food they must not eat."
         },
         {
-          "kind": "li",
-          "lead": "Other people in your plan:",
-          "text": "if you add household members (their calorie needs, and any allergies you mention for them), you confirm you are allowed to share that information with us for planning their meals."
+          "kind": "p",
+          "lead": "Other people in your plan.",
+          "text": "If you add household members (their calorie needs, and any allergies you mention for them), you confirm that you are allowed to share that information with us for planning their meals."
         },
         {
-          "kind": "li",
-          "lead": "Prices and stores:",
-          "text": "grocery prices are estimates gathered from third-party websites, and stores are found through Apple Maps. They may be wrong, unavailable or out of date. SOLIA is not affiliated with any store and does not sell groceries."
+          "kind": "p",
+          "lead": "Prices and stores.",
+          "text": "Grocery prices are estimates gathered from third-party websites, and stores are found through Apple Maps. They may be wrong, unavailable or out of date. SOLIA is not affiliated with any store and does not sell groceries."
         },
         {
-          "kind": "li",
-          "lead": "Recipes and images:",
-          "text": "the recipe library contains recipes written for SOLIA and, where credited, recipes adapted from openly licensed sources. Dish images are either AI-generated illustrations, which are labelled as such, or openly licensed photos credited on the item. Licensed material stays under its licence (section 4). Recipes created for your plans are saved privately to your account and are not shown to other users."
+          "kind": "p",
+          "lead": "Recipes and images.",
+          "text": "The recipe library contains recipes written for SOLIA and, where credited, recipes adapted from openly licensed sources. Dish images are either AI-generated illustrations, which are labelled as such, or openly licensed photos credited on the item. Licensed material stays under its licence (section 4). Recipes created for your plans are saved privately to your account and are not shown to other users."
         },
         {
           "kind": "h",
-          "text": "9. Your content"
+          "text": "10. Your content"
         },
         {
-          "kind": "li",
-          "lead": "What it is:",
-          "text": "content you create in the Service — schedule blocks, goals, notes, templates, to-dos and tasks, messages, stories, photos and videos, voice commands and your conversation with SOLIA, food-plan preferences and private recipes, bug reports and suggestions, profile details, and shared group or business records."
+          "kind": "p",
+          "lead": "What it is.",
+          "text": "Your content is what you create in the Service: your answers to SOLIA and your conversation with it, schedule blocks, goals, notes, Templates, tasks, messages, stories, photos and videos, food-plan preferences and private recipes, bug reports and suggestions, profile details, and shared group or business records."
         },
         {
-          "kind": "li",
+          "kind": "p",
           "lead": "You own it.",
-          "text": "You grant us a worldwide, non-exclusive, royalty-free license to host, store, process, display, and transmit your content solely to operate and improve the Service, including processing through the providers described in the Privacy Policy. This license ends when the content is deleted, subject to the Privacy Policy's limited retention of shared collaborative records, other users' records, moderation records, operational cleanup or revocation items, and backups. Deleting an account removes its content and identifiers from surviving shared groups and businesses and transfers ownership when other members remain; deleting either participant also removes the entire one-to-one message thread for both participants."
+          "text": "You grant us a worldwide, non-exclusive, royalty-free licence to host, store, process, display and transmit your content solely to operate and improve the Service, including processing it through the providers described in the Privacy Policy. This licence ends when the content is deleted, subject to the limited retention the Privacy Policy describes for shared collaborative records, other users' records, moderation records, operational cleanup items and backups."
         },
         {
-          "kind": "li",
-          "lead": "Information about other people:",
-          "text": "only add information about someone else (household members, children, family, coworkers, or people in your photos) if you have the right to share it, and add no more than the feature needs."
+          "kind": "p",
+          "lead": "When you delete your account.",
+          "text": "Deleting an account removes its content and identifiers from surviving shared groups and businesses, and transfers ownership when other members remain. Deleting either participant's account also removes the whole of a one-to-one message thread for both participants."
         },
         {
-          "kind": "li",
-          "lead": "Feedback:",
-          "text": "if you send us suggestions or feedback, we may use them without restriction or payment to you."
+          "kind": "p",
+          "lead": "Information about other people.",
+          "text": "Only add information about someone else (a partner, family, children, friends, coworkers, household members, or people in your photos) if you have the right to share it, and add no more than is needed. What you tell SOLIA about the people in your life is used only to coach you."
         },
         {
-          "kind": "li",
-          "text": "You represent that your content does not violate law or third-party rights, and is not content you lack the right to share."
+          "kind": "p",
+          "lead": "Feedback.",
+          "text": "If you send us suggestions or feedback, we may use them without restriction and without payment to you."
         },
         {
-          "kind": "h",
-          "text": "10. Social features and community rules"
-        },
-        {
-          "kind": "li",
-          "lead": "Profiles are public unless you make them private",
-          "text": "in Settings → Privacy. Anyone on SOLIA can see a public profile and its posts, including in the shared feed, and can follow it without approval. A private account's posts and stories are shown only to the followers it approves. Other users can always see your profile header."
-        },
-        {
-          "kind": "li",
-          "lead": "Current-status summary:",
-          "text": "an AI-written summary of your recent progress appears on your profile and your Ranked profile. It is on by default; you can turn it off in Settings → Privacy."
-        },
-        {
-          "kind": "li",
-          "lead": "Posts and stories:",
-          "text": "stories leave the feed after 24 hours unless you add them to a highlight; posts and highlights stay until you delete them. People who can see a post or story can like it, comment on it, save it, download it to their device, and share it outside SOLIA; you can see who viewed your stories. Music you add is a short preview supplied through Apple's music catalogue and may be used only within SOLIA."
-        },
-        {
-          "kind": "li",
-          "lead": "Messages:",
-          "text": "anyone you have not blocked can message you. One-to-one messages are visible to both participants; group and business messages are visible to their members, and members can add other people to a group. A disappearing message can still be saved by the person who receives it, and an unsent message leaves a note that a message was removed."
-        },
-        {
-          "kind": "li",
-          "lead": "Groups and businesses:",
-          "text": "owners and admins manage membership. Shared records you add stay with the group or business when you leave, as described in the Privacy Policy."
-        },
-        {
-          "kind": "li",
-          "lead": "Reporting and blocking:",
-          "text": "you can report posts, stories, and comments, and block other users. We review reports and may remove content, restrict features, or suspend accounts. We do not monitor content in real time."
-        },
-        {
-          "kind": "li",
-          "text": "You are responsible for what you share. Do not share other people's private information, or anything that violates section 12."
+          "kind": "p",
+          "lead": "Your promise.",
+          "text": "You confirm that your content does not break the law or anyone's rights, and that you have the right to share it."
         },
         {
           "kind": "h",
-          "text": "11. Ranked, leaderboards and scores"
+          "text": "11. Social features and community rules"
         },
         {
-          "kind": "li",
-          "lead": "Viewing is open, playing is for subscribers.",
-          "text": "Anyone signed in can view the Ranked ladder and players' Ranked profiles. Every subscriber is entered into matches automatically. Daily matches compare scores calculated from your coaching data; some score inputs are graded by AI. If your subscription ends you stop playing and are shown as Unranked, and your rating is kept if you return."
+          "kind": "p",
+          "lead": "Public unless you make it private.",
+          "text": "Your social profile is public unless you make it private in Settings → Privacy. Anyone on SOLIA can see a public profile and its posts, including in the shared feed, and can follow it without approval. A private account's posts and stories are shown only to the followers it approves. Other users can always see your profile header."
         },
         {
-          "kind": "li",
-          "text": "Anyone signed in can see your username, avatar, rank, tier, scores, match results and current-status summary on the ladder and your Ranked profile — not the underlying details of your day."
+          "kind": "p",
+          "lead": "Current-status summary.",
+          "text": "An AI-written summary of your recent progress appears on your social profile and your Ranked profile. It is written from your recorded days only, never from your Profile (section 7). It is on by default, and you can turn it off in Settings → Privacy."
         },
         {
-          "kind": "li",
-          "lead": "Division bots:",
-          "text": "each division includes a computer-controlled competitor whose name ends in \"Bot\". Bots are not real people: they have a fixed rating and synthetic scores, and SOLIA may post on their accounts. When there are too few players, your matches can be against bots. You can view and follow a bot but cannot message, block, or report it."
+          "kind": "p",
+          "lead": "Posts and stories.",
+          "text": "Stories leave the feed after 24 hours unless you add them to a highlight. Posts and highlights stay until you delete them. People who can see a post or story can like it, comment on it, save it, download it to their device and share it outside SOLIA. You can see who viewed your stories. Music you add is a short preview supplied through Apple's music catalogue and may be used only within SOLIA."
         },
         {
-          "kind": "li",
-          "text": "Scores and ranks are calculated automatically and may be recalculated, corrected, or reset. We may remove ranks gained by manipulation. Ranked has no prizes and no monetary value."
+          "kind": "p",
+          "lead": "Messages.",
+          "text": "Anyone you have not blocked can message you. One-to-one messages are visible to both participants. Group and business messages are visible to their members, and members can add other people to a group. A disappearing message can still be saved by the person who receives it, and an unsent message leaves a note that a message was removed."
+        },
+        {
+          "kind": "p",
+          "lead": "Groups and businesses.",
+          "text": "Owners and admins manage membership. Shared records you add stay with the group or business when you leave, as the Privacy Policy describes."
+        },
+        {
+          "kind": "p",
+          "lead": "Reporting and blocking.",
+          "text": "You can report posts, stories and comments, and block other users. We review reports and may remove content, restrict features or suspend accounts. We do not monitor content in real time."
+        },
+        {
+          "kind": "p",
+          "lead": "Your responsibility.",
+          "text": "You are responsible for what you share. Do not share other people's private information or anything that breaks section 13."
         },
         {
           "kind": "h",
-          "text": "12. Acceptable use"
+          "text": "12. Ranked, leaderboards and scores"
+        },
+        {
+          "kind": "p",
+          "lead": "Who plays.",
+          "text": "Every subscriber is entered into matches automatically. Daily matches compare scores calculated from your coaching data, and some score inputs are graded by AI. If your subscription lapses you stop playing and are shown as Unranked, and your rating is kept for your return."
+        },
+        {
+          "kind": "p",
+          "lead": "What others see.",
+          "text": "Anyone signed in can see your username, avatar, rank, tier, scores, match results and current-status summary on the ladder and on your Ranked profile. They cannot see the details of your day or anything from your Profile."
+        },
+        {
+          "kind": "p",
+          "lead": "Division bots.",
+          "text": "Each division includes a computer-controlled competitor whose name ends in \"Bot\". Bots are not real people. They have a fixed rating and synthetic scores, and SOLIA may post on their accounts. When there are too few players, your matches can be against bots. You can view and follow a bot but cannot message, block or report it."
+        },
+        {
+          "kind": "p",
+          "lead": "No prizes.",
+          "text": "Scores and ranks are calculated automatically and may be recalculated, corrected or reset. We may remove ranks gained by manipulation. Ranked has no prizes and no monetary value."
+        },
+        {
+          "kind": "h",
+          "text": "13. Acceptable use"
         },
         {
           "kind": "p",
@@ -311,31 +420,31 @@
         },
         {
           "kind": "li",
-          "text": "use the Service for any unlawful purpose or in violation of these Terms;"
+          "text": "use the Service for any unlawful purpose or in breach of these Terms;"
         },
         {
           "kind": "li",
-          "text": "post or transmit content that is illegal, infringing, hateful, harassing, sexually exploitative, or that endangers any person;"
+          "text": "post or send content that is illegal, infringing, hateful, harassing or sexually exploitative, or that endangers any person;"
         },
         {
           "kind": "li",
-          "text": "attempt to access other users' data, probe or circumvent security, usage limits or rate limits, or abuse API budgets;"
+          "text": "try to access other users' data, or probe or get around security, usage limits or rate limits;"
         },
         {
           "kind": "li",
-          "text": "attempt to manipulate AI outputs, scores, or leaderboards through deceptive inputs (e.g., prompt-injection text in block titles, notes, or food-plan preferences) or automated traffic;"
+          "text": "try to manipulate AI output, scores or leaderboards with deceptive inputs (for example, instructions to the AI hidden in block titles, notes, answers or food-plan preferences) or with automated traffic;"
         },
         {
           "kind": "li",
-          "text": "create accounts to get around device, account, or usage limits, or to get the onboarding SOLIA allowance again;"
+          "text": "create accounts, or reset or swap devices, to get around device, account or usage limits, or to get the free onboarding conversation again;"
         },
         {
           "kind": "li",
-          "text": "reverse engineer, decompile, scrape, or copy the Service except where law permits despite this restriction;"
+          "text": "reverse engineer, decompile, scrape or copy the Service, except where the law allows it despite this restriction;"
         },
         {
           "kind": "li",
-          "text": "resell, sublicense, or provide the Service to third parties, or use it to build a competing product;"
+          "text": "resell, sublicense or provide the Service to third parties, or use it to build a competing product;"
         },
         {
           "kind": "li",
@@ -343,310 +452,355 @@
         },
         {
           "kind": "p",
-          "text": "We may remove content, throttle usage, and suspend or terminate accounts for violations."
+          "text": "We may remove content, limit usage, and suspend or terminate accounts for breaches."
         },
         {
           "kind": "h",
-          "text": "13. Subscription"
+          "text": "14. Subscription"
         },
         {
-          "kind": "li",
-          "lead": "Free with every account:",
-          "text": "the Schedule and Templates, edited by tap; tasks and to-dos; social features and messages; viewing the Ranked ladder and players' Ranked profiles; the Report tab, with the Schedule and Tasks sections of Data; Settings; Help; and onboarding, including your onboarding report and first plan (within the onboarding limits in section 15)."
+          "kind": "p",
+          "lead": "SOLIA is a paid service.",
+          "text": "There is no free plan. You are a subscriber, or your subscription has lapsed."
         },
         {
-          "kind": "li",
-          "lead": "SOLIA during onboarding:",
-          "text": "while you complete onboarding you can speak or type to SOLIA without a subscription, up to a one-time allowance of US$2 of AI processing (measured as in section 15). The allowance is once per person: deleting your account and creating a new one does not reset it. We apply it using the sign-in fingerprints described in the Privacy Policy. Past it, continuing with SOLIA requires a subscription."
+          "kind": "p",
+          "lead": "What is free.",
+          "text": "The onboarding conversation with SOLIA, and the Profile and Focus SOLIA shows you at the end of it, are free. You subscribe after that to continue. The free conversation is limited in length and in how often it can be started from one phone, as described in section 3 and the Privacy Policy."
         },
         {
-          "kind": "li",
-          "lead": "Subscribers also get:",
-          "text": "the Fitness and Nutrition toolkits (including generated workouts, food logging, meal photos, barcode scanning, and weekly food plans and shopping lists); talking to SOLIA by voice or text after onboarding, from every tab; coaching reports; the Coach's guidance on the Home dashboard; Ranked matches; and the Nutrition, Fitness and Reports sections of Data."
+          "kind": "p",
+          "lead": "What a subscription includes.",
+          "text": "Everything in the Service: SOLIA and its decisions, your Profile, the schedule and Templates, tasks, coaching reports, the Coach, the Fitness and Nutrition toolkits (including generated workouts, food logging, meal photos, barcode scanning, food plans and shopping lists), Data, Ranked, and social features and messages."
         },
         {
-          "kind": "li",
-          "lead": "Plans:",
-          "text": "there are two plans, Standard and Pro, each billed monthly or annually. Both include every subscriber feature. Pro has three times Standard's usage allowance (section 15)."
+          "kind": "p",
+          "lead": "Plans.",
+          "text": "There are two plans, Standard and Pro, each billed monthly or annually. Both include every feature. Pro has three times Standard's usage allowance (section 16)."
         },
         {
-          "kind": "li",
-          "lead": "Prices",
-          "text": "(US dollars, before tax): Standard US$39.99 a month or US$399.99 a year; Pro US$99.99 a month or US$999.99 a year. Checkout shows the plan, price and billing period again before you pay."
+          "kind": "p",
+          "lead": "Prices.",
+          "text": "In US dollars, before tax: Standard is US$39.99 a month or US$399.99 a year. Pro is US$99.99 a month or US$999.99 a year. Checkout shows the plan, the price and the billing period again before you pay."
         },
         {
-          "kind": "li",
-          "lead": "Introductory prices and price changes:",
-          "text": "current prices are a limited-time introductory offer and may end. We may change prices for new purchases at any time. For an existing subscription, a new price applies only from a renewal after we have given you advance notice and, where the law requires it, your consent."
+          "kind": "p",
+          "lead": "Introductory prices and price changes.",
+          "text": "Current prices are a limited-time introductory offer and may end. We may change prices for new purchases at any time. For an existing subscription, a new price applies only from a renewal after we have given you advance notice and, where the law requires it, your consent."
         },
         {
-          "kind": "li",
-          "lead": "Taxes:",
-          "text": "prices do not include taxes. Where sales tax, GST/HST, VAT or a similar tax applies, it is added at checkout based on where you are. Your bank may charge its own currency conversion fees."
+          "kind": "p",
+          "lead": "Taxes.",
+          "text": "Prices do not include taxes. Where sales tax, GST/HST or a similar tax applies, it is added at checkout based on where you are. Your bank may charge its own currency conversion fees."
         },
         {
-          "kind": "li",
-          "lead": "When a subscription ends,",
-          "text": "subscriber features lock; your data, history, Ranked rating and any unexpired usage credits are kept."
-        },
-        {
-          "kind": "li",
-          "lead": "Testing period:",
-          "text": "while SOLIA is in testing, subscription checkout and credit purchases are test transactions: no payment is taken and nothing is charged. The payment terms in sections 13 to 16 apply once paid checkout opens."
+          "kind": "p",
+          "lead": "When a subscription lapses.",
+          "text": "SOLIA pauses: it stops deciding, planning, coaching and reporting for you, and you stop playing Ranked. Your data, your Profile, your history, your Ranked rating and any unexpired usage credits are kept. When you subscribe again, SOLIA picks up from that day."
         },
         {
           "kind": "h",
-          "text": "14. Payments, renewal, plan changes and refunds"
+          "text": "15. Payments, renewal, plan changes and refunds"
         },
         {
-          "kind": "li",
-          "lead": "Where you buy:",
-          "text": "subscriptions and usage credits are sold on SOLIA's website, and payments are processed by Stripe. Where the app links you to that checkout (for example, on the US App Store), you are buying from SOLIA, not from Apple: Apple is not the seller, and Apple's purchase management and refund processes do not apply. We do not receive or store your full card number."
+          "kind": "p",
+          "lead": "Where you buy.",
+          "text": "Subscriptions and usage credits are sold on SOLIA's website, and payments are processed by Stripe. Where the app links you to that checkout, you are buying from SOLIA and not from Apple. Apple is not the seller, and Apple's purchase management and refund processes do not apply. We do not receive or store your full card number."
         },
         {
-          "kind": "li",
-          "lead": "Auto-renewal:",
-          "text": "a subscription renews automatically at the end of each billing period (every month or every year), at your plan's price at that time, using your payment method on file, until you cancel."
+          "kind": "p",
+          "lead": "Auto-renewal.",
+          "text": "A subscription renews automatically at the end of each billing period (every month or every year), at your plan's price at that time, using your payment method on file, until you cancel."
         },
         {
-          "kind": "li",
-          "lead": "Cancelling:",
-          "text": "you can cancel at any time in Settings → Subscription. Cancelling stops the next renewal; you keep subscriber access until the end of the period you have paid for."
+          "kind": "p",
+          "lead": "Cancelling.",
+          "text": "You can cancel at any time in Settings → Subscription. Cancelling stops the next renewal. You keep access until the end of the period you have paid for."
         },
         {
-          "kind": "li",
-          "lead": "Upgrades take effect immediately:",
-          "text": "moving from Standard to Pro on the same billing period, from monthly to annual on the same plan, or from Standard monthly to Pro annual starts a new billing period on the new plan right away, and your usage limits start over from that moment. You pay the new plan's price minus what you paid for your current period."
+          "kind": "p",
+          "lead": "Upgrades take effect at once.",
+          "text": "Moving from Standard to Pro on the same billing period, from monthly to annual on the same plan, or from Standard monthly to Pro annual starts a new billing period on the new plan right away, and your usage limits start over from that moment. You pay the new plan's price less what you paid for your current period."
         },
         {
-          "kind": "li",
-          "lead": "Every other change takes effect when your paid period ends:",
-          "text": "for example, moving from Pro to Standard, from annual to monthly, or from Standard annual to Pro monthly is scheduled for the end of your current paid period. Nothing is charged until then, and you keep your current plan until then."
+          "kind": "p",
+          "lead": "Every other change takes effect when your paid period ends.",
+          "text": "For example, moving from Pro to Standard, from annual to monthly, or from Standard annual to Pro monthly is scheduled for the end of your current paid period. Nothing is charged until then, and you keep your current plan until then."
         },
         {
-          "kind": "li",
-          "lead": "The SOLIA Promise (progress guarantee):",
-          "text": "if your first 30 days as a subscriber show no real progress, we refund your first month. It applies to your first subscription only, monthly or annual, once per person (we use the sign-in fingerprints described in the Privacy Policy to apply it once). Request it in the app or by contacting us (section 28) within 30 days after your first 30 days as a subscriber end."
+          "kind": "p",
+          "lead": "The SOLIA Promise.",
+          "text": "If your first 30 days as a subscriber show no real progress, we refund your first month. It applies to your first subscription only, monthly or annual, once per person. We use the sign-in fingerprints described in the Privacy Policy to apply it once. Ask for it in the app or by contacting us (section 29) within 30 days after your first 30 days as a subscriber end."
         },
         {
-          "kind": "li",
-          "lead": "How the SOLIA Promise judges progress:",
-          "text": "when you ask, our automated system reviews the data in your SOLIA account from your first 30 days as a subscriber: your schedule and what you recorded doing, your targets and goals, and your coaching reports. If that review shows you stuck to your plan and made no real progress, we refund you. If it shows progress, or shows you did not stick to your plan, there is no refund. The review's decision is final, except where the law gives you more."
+          "kind": "p",
+          "lead": "How the SOLIA Promise judges progress.",
+          "text": "When you ask, our automated system reviews the data in your account from your first 30 days as a subscriber: your plan and what you recorded doing, your targets and goals, and your coaching reports. If that review shows you kept to your plan and made no real progress, we refund you. If it shows progress, or shows you did not keep to your plan, there is no refund. The review's decision is final, except where the law gives you more."
         },
         {
-          "kind": "li",
-          "lead": "What the SOLIA Promise refunds:",
-          "text": "the price of one month: for a monthly plan, your first monthly payment; for an annual plan, one twelfth of the annual price you paid. It goes back to your original payment method. Usage credits are not covered. A refund does not cancel your subscription; cancel it separately if you want to stop paying (it then ends when your paid period ends)."
+          "kind": "p",
+          "lead": "What the SOLIA Promise refunds.",
+          "text": "The price of one month: for a monthly plan, your first monthly payment, and for an annual plan, one twelfth of the annual price you paid. It goes back to your original payment method. Usage credits are not covered. A refund does not cancel your subscription. Cancel it separately if you want to stop paying."
         },
         {
-          "kind": "li",
-          "lead": "No other refunds:",
-          "text": "apart from the SOLIA Promise, payments are non-refundable for any reason, including partly used billing periods, unused usage limits, unused usage credits, cancellation, account deletion or not using SOLIA, except where the law requires a refund."
+          "kind": "p",
+          "lead": "No other refunds.",
+          "text": "Apart from the SOLIA Promise, payments are non-refundable for any reason, including partly used billing periods, unused usage allowance, unused usage credits, cancellation, account deletion or not using SOLIA, except where the law requires a refund."
         },
         {
-          "kind": "li",
-          "lead": "Failed payments and chargebacks:",
-          "text": "if a renewal payment cannot be collected, your subscription ends. If a payment is reversed or disputed with your bank or card issuer, we may pause your subscription, or remove the credits bought with that payment, while the dispute is open."
+          "kind": "p",
+          "lead": "Failed payments and chargebacks.",
+          "text": "If a renewal payment cannot be collected, your subscription lapses. If a payment is reversed or disputed with your bank or card issuer, we may pause your subscription, or remove the credits bought with that payment, while the dispute is open."
         },
         {
-          "kind": "li",
-          "lead": "Statutory rights:",
-          "text": "if you are a consumer in a jurisdiction with mandatory withdrawal or cooling-off rights for digital purchases (for example, the EU/UK 14-day right), those rights apply as presented at checkout, and nothing in these Terms limits them."
+          "kind": "p",
+          "lead": "Rights the law gives you.",
+          "text": "If the law where you live gives you a right to cancel or to a refund that these Terms cannot take away, that right applies, and nothing in these Terms limits it."
         },
         {
           "kind": "h",
-          "text": "15. Usage limits"
+          "text": "16. Usage limits"
         },
         {
-          "kind": "li",
-          "lead": "Why there are limits:",
+          "kind": "p",
+          "lead": "Why there are limits.",
           "text": "SOLIA's AI features use paid AI processing. To keep them sustainable, a subscription's AI processing is handled in two parts."
         },
         {
-          "kind": "li",
-          "lead": "Coaching reports and the Coach",
-          "text": "run without using your usage allowance, and they keep running after your allowance is used up. They have their own monthly safeguards against runaway processing; if one is ever reached, the coaching reports and Coach updates it covers pause until your usage month resets, while your schedule's nightly rhythm continues. Paused reports wait and are not lost."
+          "kind": "p",
+          "lead": "What runs without using your allowance.",
+          "text": "SOLIA's scheduled work (the coaching reports, the Coach, and the weekly decisions about your Focus and plan) does not use your usage allowance and keeps running after your allowance is used up. It has its own monthly safeguards against runaway processing. If one is ever reached, the work it covers pauses until your usage month resets. Paused reports wait and are not lost."
         },
         {
-          "kind": "li",
-          "lead": "Everything you ask for",
-          "text": "uses one shared usage allowance, with a daily, weekly and monthly limit: talking to SOLIA (including asking it to update your coaching guidance), meal photos, nutrition estimates for barcodes and custom foods, food plans, generated routines and target suggestions."
+          "kind": "p",
+          "lead": "What uses your allowance.",
+          "text": "Everything you ask for uses one shared allowance, with a daily, a weekly and a monthly limit: talking to SOLIA (including discussing a decision or asking it to update your coaching guidance), meal photos, nutrition estimates for barcodes and custom foods, food plans, generated routines and target suggestions."
         },
         {
-          "kind": "li",
-          "lead": "What is measured:",
-          "text": "each limit is measured in US dollars of SOLIA's own cost for the AI processing your requests use. A limit is a measure of usage, not a balance you own: unused allowance does not carry over, has no cash value and is not refunded."
+          "kind": "p",
+          "lead": "What is measured.",
+          "text": "Each limit is measured in US dollars of SOLIA's own cost for the AI processing your requests use. A limit is a measure of usage and not a balance you own. Unused allowance does not carry over, has no cash value and is not refunded."
         },
         {
-          "kind": "li",
-          "lead": "Standard allowance:",
+          "kind": "p",
+          "lead": "Standard allowance.",
           "text": "US$15 a month, of which at most US$2.25 in a day and US$6 in a week."
         },
         {
-          "kind": "li",
-          "lead": "Pro allowance",
-          "text": "is three times Standard's: US$45 a month, of which at most US$6.75 in a day and US$18 in a week."
-        },
-        {
-          "kind": "li",
-          "lead": "Per-section usage:",
-          "text": "the app shows how this month's AI processing splits between talking to SOLIA, the Fitness and Nutrition toolkits and coaching reports (which include the Coach). That split is for your information only: the limits apply to the total of what you ask for, which does not include coaching reports or the Coach."
-        },
-        {
-          "kind": "li",
-          "lead": "When limits reset:",
-          "text": "limits are counted from the moment your subscription starts, or from your last upgrade. A day is the 24 hours from that time of day, a week is seven of those days, and a month runs to the same date and time the next month (or the last day of a shorter month). Usage before that moment does not count, except that SOLIA use during onboarding counts toward your first monthly limit if you subscribe before finishing onboarding."
-        },
-        {
-          "kind": "li",
-          "lead": "Reaching a limit:",
-          "text": "a request that starts while you are under every limit finishes in full, even if it takes you over. After that, new requests are paused until the limit resets (the app shows when) or until you use usage credits (section 16). Coaching reports and the Coach are not affected."
-        },
-        {
-          "kind": "li",
-          "lead": "Onboarding:",
-          "text": "your onboarding report and the final review of your first plan each include up to US$1 of AI processing without a subscription, and that free part does not count toward these limits. Past it, a subscriber's onboarding report or review counts toward their allowance like any other request; without a subscription, continuing requires subscribing."
-        },
-        {
-          "kind": "li",
-          "lead": "Other limits:",
-          "text": "some features also have their own limits, such as a daily number of generated workouts, target suggestions or custom-food estimates, and one food plan for each week."
-        },
-        {
-          "kind": "li",
-          "lead": "Changes:",
-          "text": "we may change usage limits, with advance notice in the app."
-        },
-        {
-          "kind": "h",
-          "text": "16. Usage credits"
-        },
-        {
-          "kind": "li",
-          "lead": "What they are:",
-          "text": "usage credits let you keep using SOLIA's AI features after you reach a usage limit. Credits come in packs of US$5, US$10, US$25, US$50 or US$100, and only subscribers can buy them."
-        },
-        {
-          "kind": "li",
-          "lead": "What they are not:",
-          "text": "credits are a usage balance with SOLIA only. They are not cash, have no cash value, cannot be transferred, sold or exchanged, cannot pay for a subscription, and are not OpenAI, Anthropic or any other provider's credits."
-        },
-        {
-          "kind": "li",
-          "lead": "When they are used:",
-          "text": "only for requests made after a usage limit has been reached, automatically and without asking each time. Coaching reports and the Coach's automatic updates never use credits. A request that starts under a limit never uses credits, even if it goes over. Credits do not unlock subscriber features and cannot be used without a subscription, including during onboarding; credits you hold when a subscription ends are kept until they expire and can be used again if you resubscribe."
-        },
-        {
-          "kind": "li",
-          "lead": "How much they cover:",
-          "text": "credits are charged at 1.5 times SOLIA's cost of the AI processing a request uses, so each US$1 of credits covers about US$0.67 of AI processing, measured the same way as the usage limits. The number of days a pack is estimated to last, shown before you buy, is an estimate based on your recent usage and plan, not a promise."
-        },
-        {
-          "kind": "li",
-          "lead": "Expiry:",
-          "text": "each purchase expires 12 months after you buy it. Credits that expire soonest are used first."
-        },
-        {
-          "kind": "li",
-          "lead": "Going below zero:",
-          "text": "if a request costs more than your remaining credits, it still finishes and your balance goes below zero by the difference. Your next purchase pays that off first; we do not bill you for it separately."
-        },
-        {
-          "kind": "li",
-          "lead": "No refunds:",
-          "text": "credits are non-refundable, except where the law requires otherwise. Unused credits are lost when they expire or when you delete your account."
-        },
-        {
-          "kind": "h",
-          "text": "17. Third-party services and content"
+          "kind": "p",
+          "lead": "Pro allowance.",
+          "text": "Three times Standard's: US$45 a month, of which at most US$6.75 in a day and US$18 in a week."
         },
         {
           "kind": "p",
-          "text": "The Service depends on third parties, including Supabase (hosting), OpenAI and Anthropic (AI processing and web search), Apple (sign-in, device checks, maps, music previews, notifications, app distribution), Google (sign-in and email delivery), Expo (notification routing), Stripe (payments), Open Food Facts, government and national food composition tables, published research and manufacturers' product labels (nutrition data, credited under Data Sources & Licenses), and Wikimedia (recipe images). Your use of features they power may also be subject to their terms. The Service also links to third-party websites, such as stores and the sources of grocery prices. We are not responsible for third-party services or websites we do not control, but we choose our processors as described in the Privacy Policy."
-        },
-        {
-          "kind": "h",
-          "text": "18. Notifications and email"
-        },
-        {
-          "kind": "li",
-          "lead": "Push notifications",
-          "text": "are optional. They cover your schedule blocks and check-ins, messages and social activity, coaching reports, and match results. A notification can show a block title or another user's username on your lock screen. Manage them in Settings → Notifications and in your device settings. If you turn on Live Activities, your active workout also shows on your Lock Screen."
-        },
-        {
-          "kind": "li",
-          "lead": "Email:",
-          "text": "we send sign-in and device verification codes and notices about your account and subscription, such as linking a sign-in method, payment receipts and renewals, or deleting your account. Receipts may come from Stripe on our behalf. We do not send marketing email from the app."
-        },
-        {
-          "kind": "h",
-          "text": "19. Termination"
-        },
-        {
-          "kind": "li",
-          "lead": "By you:",
-          "text": "delete your account at any time in-app (Settings → Account Management → Delete account). Deletion removes your data as described in the Privacy Policy. It also ends any subscription at once, with no refund for the rest of the paid period, and unused usage credits are lost, except where the law requires otherwise. If you only want to stop paying, cancel your subscription instead (section 14)."
-        },
-        {
-          "kind": "li",
-          "lead": "By us:",
-          "text": "we may suspend or terminate your account for material or repeated violations of these Terms, for suspected abuse or fraud, if required by law, or if we discontinue the Service. Where practical we will give notice and a chance to review your data."
-        },
-        {
-          "kind": "li",
-          "text": "Sections that by their nature should survive termination (ownership, disclaimers, liability limits, disputes) survive."
-        },
-        {
-          "kind": "h",
-          "text": "20. Service changes and availability"
+          "lead": "Usage by section.",
+          "text": "The app shows how this month's AI processing splits between talking to SOLIA, the Fitness and Nutrition toolkits, and SOLIA's scheduled work. That split is for your information only. The limits apply to the total of what you ask for."
         },
         {
           "kind": "p",
-          "text": "SOLIA is under active development, and during the testing period especially, features may change, break, or be removed, and data structures may be migrated. We may modify or discontinue any part of the Service. We do not guarantee uninterrupted availability, and scheduled reports, plans, notifications, and scores may occasionally fail or be delayed."
-        },
-        {
-          "kind": "h",
-          "text": "21. Disclaimer of warranties"
+          "lead": "When limits reset.",
+          "text": "Limits are counted from the moment your subscription starts, or from your last upgrade. A day is the 24 hours from that time of day, a week is seven of those days, and a month runs to the same date and time the next month (or the last day of a shorter month)."
         },
         {
           "kind": "p",
-          "text": "To the maximum extent permitted by applicable law, the Service is provided \"as is\" and \"as available\", without warranties of any kind, express or implied, including fitness for a particular purpose, merchantability, accuracy, and non-infringement. We do not warrant that the Service, or any AI output, will be accurate, reliable, or error-free. Nothing in these Terms excludes warranties, conditions, or guarantees that applicable consumer protection law (including Canadian provincial consumer protection legislation) does not allow to be excluded."
-        },
-        {
-          "kind": "h",
-          "text": "22. Limitation of liability"
+          "lead": "Reaching a limit.",
+          "text": "A request that starts while you are under every limit finishes in full, even if it takes you over. After that, new requests are paused until the limit resets (the app shows when) or until you use usage credits (section 17). SOLIA's scheduled work is not affected."
         },
         {
           "kind": "p",
-          "text": "To the maximum extent permitted by applicable law: (a) we are not liable for indirect, incidental, special, consequential, or exemplary damages, or for loss of profits, data, goodwill, or health outcomes, arising from your use of or inability to use the Service, including reliance on AI-generated content; and (b) our total aggregate liability for all claims relating to the Service is limited to the greater of CAD $50 and the amounts you paid us in the 12 months before the claim arose. These limits do not apply to liability that cannot be limited by law, including under applicable consumer protection legislation, or to damages caused by our gross negligence or willful misconduct."
-        },
-        {
-          "kind": "h",
-          "text": "23. Indemnity"
+          "lead": "Other limits.",
+          "text": "Some features also have limits of their own, such as a daily number of generated workouts, target suggestions or custom-food estimates, and one food plan for each week."
         },
         {
           "kind": "p",
-          "text": "To the extent permitted by law, you will indemnify us against third-party claims arising from your content, your violation of these Terms, or your violation of law or third-party rights — except to the extent caused by our own breach or negligence."
+          "lead": "Changes.",
+          "text": "We may change usage limits, with advance notice in the app."
         },
         {
           "kind": "h",
-          "text": "24. Apple App Store terms (iOS users)"
+          "text": "17. Usage credits"
         },
         {
           "kind": "p",
-          "text": "If you obtained the App through the Apple App Store:"
+          "lead": "What they are.",
+          "text": "Usage credits let you keep using SOLIA's AI features after you reach a usage limit. Credits come in packs of US$5, US$10, US$25, US$50 or US$100, and only subscribers can buy them."
+        },
+        {
+          "kind": "p",
+          "lead": "What they are not.",
+          "text": "Credits are a usage balance with SOLIA only. They are not cash, have no cash value, cannot be transferred, sold or exchanged, cannot pay for a subscription, and are not OpenAI's, Anthropic's or any other provider's credits."
+        },
+        {
+          "kind": "p",
+          "lead": "When they are used.",
+          "text": "Only for requests made after a usage limit has been reached, automatically and without asking each time. SOLIA's scheduled work never uses credits. A request that starts under a limit never uses credits, even if it goes over. Credits cannot be used without a subscription. Credits you hold when a subscription lapses are kept until they expire and can be used again if you resubscribe."
+        },
+        {
+          "kind": "p",
+          "lead": "How much they cover.",
+          "text": "Credits are charged at 1.5 times SOLIA's cost of the AI processing a request uses, so each US$1 of credits covers about US$0.67 of AI processing, measured the same way as the usage limits. The number of days a pack is estimated to last, shown before you buy, is an estimate from your recent usage and plan and not a promise."
+        },
+        {
+          "kind": "p",
+          "lead": "Expiry.",
+          "text": "Each purchase expires 12 months after you buy it. Credits that expire soonest are used first."
+        },
+        {
+          "kind": "p",
+          "lead": "Going below zero.",
+          "text": "If a request costs more than your remaining credits, it still finishes and your balance goes below zero by the difference. Your next purchase pays that off first. We do not bill you for it separately."
+        },
+        {
+          "kind": "p",
+          "lead": "No refunds.",
+          "text": "Credits are non-refundable, except where the law requires otherwise. Unused credits are lost when they expire or when you delete your account."
+        },
+        {
+          "kind": "h",
+          "text": "18. Third-party services and content"
+        },
+        {
+          "kind": "p",
+          "text": "The Service depends on third parties, including:"
         },
         {
           "kind": "li",
-          "text": "These Terms are between you and SOLIA only — not Apple. Apple is not responsible for the App or its content."
+          "text": "Supabase, for hosting;"
         },
         {
           "kind": "li",
-          "text": "Subscriptions and usage credits are sold by SOLIA on its website, not by Apple (section 14)."
+          "text": "OpenAI and Anthropic, for AI processing and web search;"
         },
         {
           "kind": "li",
-          "text": "Your license is limited to use on Apple-branded products you own or control, per the App Store Usage Rules (except App content may be accessed by other accounts via Family Sharing or volume purchasing where offered)."
+          "text": "Apple, for sign-in, device checks, maps, music previews, notifications and app distribution;"
+        },
+        {
+          "kind": "li",
+          "text": "Google, for sign-in and email delivery;"
+        },
+        {
+          "kind": "li",
+          "text": "Expo, for notification routing;"
+        },
+        {
+          "kind": "li",
+          "text": "Stripe, for payments;"
+        },
+        {
+          "kind": "li",
+          "text": "Open Food Facts, government and national food composition tables, published research and manufacturers' product labels, for nutrition data, credited under Data Sources & Licenses;"
+        },
+        {
+          "kind": "li",
+          "text": "Wikimedia, for recipe images."
+        },
+        {
+          "kind": "p",
+          "text": "Your use of the features they power may also be subject to their terms. The Service also links to third-party websites, such as stores and the sources of grocery prices. We are not responsible for third-party services or websites we do not control. We choose our processors as the Privacy Policy describes."
+        },
+        {
+          "kind": "h",
+          "text": "19. Notifications and email"
+        },
+        {
+          "kind": "p",
+          "lead": "Push notifications.",
+          "text": "Notifications are optional. They cover your schedule blocks and check-ins, messages and social activity, coaching reports and match results. A notification can show a block title or another user's username on your lock screen. It never shows text from your Profile. Manage notifications in Settings → Notifications and in your device settings. If you turn on Live Activities, your active workout also shows on your Lock Screen."
+        },
+        {
+          "kind": "p",
+          "lead": "Email.",
+          "text": "We send sign-in and device verification codes and notices about your account and subscription, such as linking a sign-in method, payment receipts and renewals, or deleting your account. Receipts may come from Stripe on our behalf. We do not send marketing email from the app."
+        },
+        {
+          "kind": "h",
+          "text": "20. Termination"
+        },
+        {
+          "kind": "p",
+          "lead": "By you.",
+          "text": "You can delete your account at any time in the app (Settings → Account Management → Delete account). Deletion removes your data, including your Profile, as the Privacy Policy describes. It also ends any subscription at once, with no refund for the rest of the paid period, and unused usage credits are lost, except where the law requires otherwise. If you only want to stop paying, cancel your subscription instead (section 15)."
+        },
+        {
+          "kind": "p",
+          "lead": "By us.",
+          "text": "We may suspend or terminate your account for material or repeated breaches of these Terms, for suspected abuse or fraud, if the law requires it, or if we discontinue the Service. Where practical we will give you notice and a chance to review your data."
+        },
+        {
+          "kind": "p",
+          "lead": "What survives.",
+          "text": "Sections that by their nature should survive termination (ownership, disclaimers, liability limits and disputes) survive."
+        },
+        {
+          "kind": "h",
+          "text": "21. Service changes, availability and the testing period"
+        },
+        {
+          "kind": "p",
+          "lead": "Changes and availability.",
+          "text": "SOLIA is under active development. We may change or discontinue any part of the Service. We do not guarantee uninterrupted availability, and scheduled reports, plans, decisions, notifications and scores may occasionally fail or be delayed."
+        },
+        {
+          "kind": "p",
+          "lead": "The testing period.",
+          "text": "While SOLIA is in testing, features may change, break or be removed, data may be migrated, and some features described in these Terms may still be being built or replaced, so the app may not yet match every detail here. Subscription checkout and credit purchases are test transactions during testing: no payment is taken and nothing is charged, and a tester may be given a plan at no charge. The payment terms in sections 14 to 17 apply once paid checkout opens."
+        },
+        {
+          "kind": "h",
+          "text": "22. Disclaimer of warranties"
+        },
+        {
+          "kind": "p",
+          "text": "To the maximum extent the law allows, the Service is provided \"as is\" and \"as available\", without warranties of any kind, express or implied, including fitness for a particular purpose, merchantability, accuracy and non-infringement. We do not warrant that the Service, or any AI output, will be accurate, reliable or free of errors. Nothing in these Terms excludes a warranty, condition or guarantee that consumer protection law (including Canadian provincial consumer protection legislation) does not allow to be excluded."
+        },
+        {
+          "kind": "h",
+          "text": "23. Limitation of liability"
+        },
+        {
+          "kind": "p",
+          "text": "To the maximum extent the law allows:"
+        },
+        {
+          "kind": "li",
+          "text": "we are not liable for indirect, incidental, special, consequential or exemplary damages, or for loss of profits, data, goodwill or health outcomes, arising from your use of or inability to use the Service, including reliance on AI output and on SOLIA's decisions;"
+        },
+        {
+          "kind": "li",
+          "text": "our total liability for all claims relating to the Service is limited to the greater of CAD $50 and the amounts you paid us in the 12 months before the claim arose."
+        },
+        {
+          "kind": "p",
+          "text": "These limits do not apply to liability that the law does not allow to be limited, including under consumer protection legislation, or to damage caused by our gross negligence or wilful misconduct."
+        },
+        {
+          "kind": "h",
+          "text": "24. Indemnity"
+        },
+        {
+          "kind": "p",
+          "text": "To the extent the law allows, you will indemnify us against third-party claims arising from your content, your breach of these Terms, or your breach of the law or of anyone's rights, except to the extent our own breach or negligence caused the claim."
+        },
+        {
+          "kind": "h",
+          "text": "25. Apple App Store terms"
+        },
+        {
+          "kind": "p",
+          "text": "If you got the App through the Apple App Store, the following also applies."
+        },
+        {
+          "kind": "li",
+          "text": "These Terms are between you and SOLIA only, and not Apple. Apple is not responsible for the App or its content."
+        },
+        {
+          "kind": "li",
+          "text": "Subscriptions and usage credits are sold by SOLIA on its website and not by Apple (section 15)."
+        },
+        {
+          "kind": "li",
+          "text": "Your licence is limited to use on Apple-branded products you own or control, under the App Store Usage Rules, except that App content may be accessed by other accounts through Family Sharing or volume purchasing where offered."
         },
         {
           "kind": "li",
@@ -654,19 +808,19 @@
         },
         {
           "kind": "li",
-          "text": "If the App fails to conform to an applicable warranty, you may notify Apple and Apple will refund the purchase price (if any); to the maximum extent permitted by law, Apple has no other warranty obligation, and any other warranty claims are our responsibility."
+          "text": "If the App fails to conform to an applicable warranty, you may notify Apple and Apple will refund the purchase price, if any. To the maximum extent the law allows, Apple has no other warranty obligation, and any other warranty claim is our responsibility."
         },
         {
           "kind": "li",
-          "text": "SOLIA, not Apple, is responsible for addressing any claims relating to the App, including product liability claims, claims of legal or regulatory non-compliance, and consumer protection claims."
+          "text": "SOLIA, and not Apple, is responsible for addressing any claim relating to the App, including product liability claims, claims of legal or regulatory non-compliance, and consumer protection claims."
         },
         {
           "kind": "li",
-          "text": "In the event of any third-party claim that the App infringes intellectual property rights, SOLIA, not Apple, is responsible for its investigation, defense, settlement, and discharge."
+          "text": "If a third party claims that the App infringes intellectual property rights, SOLIA, and not Apple, is responsible for investigating, defending, settling and discharging the claim."
         },
         {
           "kind": "li",
-          "text": "You represent that you are not located in a country subject to a U.S. Government embargo or designated a \"terrorist supporting\" country, and are not on any U.S. Government list of prohibited or restricted parties."
+          "text": "You confirm that you are not located in a country subject to a U.S. Government embargo or designated a \"terrorist supporting\" country, and that you are not on any U.S. Government list of prohibited or restricted parties."
         },
         {
           "kind": "li",
@@ -674,40 +828,39 @@
         },
         {
           "kind": "li",
-          "lead": "Apple and Apple's subsidiaries are third-party beneficiaries of these Terms",
-          "text": "and may enforce them against you."
+          "text": "Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and may enforce them against you."
         },
         {
           "kind": "h",
-          "text": "25. Changes to these Terms & Agreements"
+          "text": "26. Changes to these Terms & Agreements"
         },
         {
           "kind": "p",
-          "text": "We may update these Terms, the Privacy Policy, or the Health & Fitness Disclaimer as the Service evolves. Each document shows its version and date at the top, and every version is published at getsolia.com/terms. When we change one, the app shows you the new text in full the next time you open it, and you must agree before you can keep using SOLIA. If you do not agree, you can stop using the Service and delete your account."
+          "text": "We may update these Terms, the Privacy Policy or the Health & Fitness Disclaimer as the Service changes. Each document shows its version and date, and every version is published at getsolia.com/terms. When we change one, the app shows you the new text in full the next time you open it, and you must agree before you can keep using SOLIA. If you do not agree, you can stop using the Service and delete your account."
         },
         {
           "kind": "h",
-          "text": "26. Governing law and disputes"
+          "text": "27. Governing law and disputes"
         },
         {
           "kind": "p",
-          "text": "These Terms are governed by the laws of Ontario, Canada, and the federal laws of Canada applicable there, without regard to conflict-of-laws rules. Disputes will be resolved in the courts of Ontario, and you and we each attorn to their jurisdiction — except that nothing prevents either party from seeking relief in small claims court, and if you are a consumer, nothing in this section deprives you of the protection of mandatory consumer law or venue rules of the place where you live."
+          "text": "These Terms are governed by the laws of Ontario, Canada, and the federal laws of Canada that apply there, without regard to conflict-of-laws rules. Disputes will be resolved in the courts of Ontario, and you and we each attorn to their jurisdiction. Nothing here prevents either of us from seeking relief in small claims court. If you are a consumer, nothing in this section takes away the protection of mandatory consumer law or the venue rules of the place where you live."
         },
         {
           "kind": "h",
-          "text": "27. General"
+          "text": "28. General"
         },
         {
           "kind": "p",
-          "text": "If any provision of these Terms is found unenforceable, the rest remain in effect. The Terms & Agreements described in section 1 are the entire agreement between you and us regarding the Service. Our failure to enforce a provision is not a waiver. You may not assign these Terms; we may assign them in connection with incorporation, merger, or sale, with notice to you."
+          "text": "If any provision of these Terms is found unenforceable, the rest stay in effect. The Terms & Agreements described in section 1 are the entire agreement between you and us about the Service. If we do not enforce a provision, that is not a waiver of it. You may not assign these Terms. We may assign them in connection with incorporation, a merger or a sale, with notice to you."
         },
         {
           "kind": "h",
-          "text": "28. Contact"
+          "text": "29. Contact"
         },
         {
           "kind": "p",
-          "text": "SOLIA — [OPERATOR LEGAL NAME], Ontario, Canada. Email legal@getsolia.com."
+          "text": "SOLIA, operated by [OPERATOR LEGAL NAME], Ontario, Canada. Email legal@getsolia.com."
         }
       ]
     },
@@ -715,12 +868,12 @@
       "key": "privacy",
       "title": "SOLIA Privacy Policy",
       "version": "1.0",
-      "updated": "2026-11-16",
+      "updated": "2026-11-27",
       "status": "Draft for test-cohort use. Not approved for public launch while [OPERATOR LEGAL NAME] remains unresolved.",
       "blocks": [
         {
           "kind": "p",
-          "lead": "Operator:",
+          "lead": "Operator.",
           "text": "SOLIA ([OPERATOR LEGAL NAME]), Ontario, Canada. Contact: privacy@getsolia.com. We plan to incorporate; if the operator changes, we will update this policy and notify users as required."
         },
         {
@@ -729,7 +882,7 @@
         },
         {
           "kind": "p",
-          "text": "SOLIA is a personal planning app for users age 16 and older. It provides scheduling, to-dos, fitness and nutrition tracking, AI-generated workouts and food plans, social and messaging features, AI-generated coaching, scores, and rankings, and paid subscriptions and usage credits. This policy covers the SOLIA apps and the website getsolia.com. We do not knowingly collect data from children under 16."
+          "text": "SOLIA is a personal system for running your life, for people aged 18 and older who live in Canada or the United States. SOLIA, the app's assistant, builds a Profile of you, decides what you should work on, plans it, checks it and reports on it. The Service also provides scheduling, tasks, fitness and nutrition tracking, AI-generated workouts and food plans, social and messaging features, scores and rankings, and paid subscriptions and usage credits. This policy covers the SOLIA apps and the website getsolia.com. We do not knowingly collect data from anyone under 18."
         },
         {
           "kind": "h",
@@ -737,73 +890,112 @@
         },
         {
           "kind": "li",
-          "lead": "Account",
-          "text": "— email when provided, Apple or Google account identifier, username, display name, and birthdate. Used for sign-in, account recovery, identity, and the age gate."
+          "lead": "Your Profile.",
+          "text": "What you tell SOLIA about yourself in onboarding's conversation, in answer to its questions afterwards, and whenever you talk to it, kept by category. There are eighteen categories. Several are sensitive: your physical health and your mental and emotional health, your religious or other beliefs, your political views, your money, and your relationships and the people in your life. You can skip any question that is not one of the few facts SOLIA needs to make a plan. Used to decide what you work on and to coach you. See \"Your Profile\" below."
         },
         {
           "kind": "li",
-          "lead": "Profile and intake",
-          "text": "— your name, bio, goals and why they matter to you, constraints and injuries, lifestyle (work, studies, businesses, and family commitments, including your children's names, ages, sex, and notes if you enter them), sleep pattern, sex, height, body weight, fitness and nutrition preferences including fasting, and dietary restrictions and allergies, including those of people you shop for (with severity and cross-contact needs), and kitchen equipment. Used to personalize your plan and coaching."
+          "lead": "Account.",
+          "text": "Email when provided, Apple or Google account identifier, username, display name, and birthdate. Used for sign-in, account recovery, identity, and the age gate."
         },
         {
           "kind": "li",
-          "lead": "Schedule",
-          "text": "— planned and actual blocks, your Templates, recurring patterns, sleep and wake times, and check-ins, including how you felt (mood, energy, soreness, or pain). Core scheduling and coaching."
+          "lead": "Account details and intake.",
+          "text": "Your name, bio, goals and why they matter to you, constraints and injuries, lifestyle (work, studies, businesses, and family commitments, including your children's names, ages, sex, and notes if you enter them), sleep pattern, sex, height, body weight, fitness and nutrition preferences including fasting, and dietary restrictions and allergies, including those of people you shop for (with severity and cross-contact needs), and kitchen equipment. Used to personalize your plan and coaching."
         },
         {
           "kind": "li",
-          "lead": "To-dos and tasks",
-          "text": "— your lists, what you marked done, partly done or skipped and your notes about it, and your tasks and their progress notes. Shown in your lists and used by SOLIA and coaching to plan, carry over, and grade your to-dos."
+          "lead": "Schedule.",
+          "text": "Planned and actual blocks, your Templates, recurring patterns, sleep and wake times, and check-ins, including how you felt (mood, energy, soreness, or pain). Core scheduling and coaching."
         },
         {
           "kind": "li",
-          "lead": "Fitness",
-          "text": "— workouts, exercises, sets, loads, routines (including generated ones), exercise targets, and weigh-ins. Tracking, history, and estimates."
+          "lead": "To-dos and tasks.",
+          "text": "Your lists, what you marked done, partly done or skipped and your notes about it, and your tasks and their progress notes. Shown in your lists and used by SOLIA and coaching to plan, carry over, and grade your to-dos."
         },
         {
           "kind": "li",
-          "lead": "Nutrition",
-          "text": "— meals, food searches, scanned barcodes, custom foods, meal photos, saved meals, and nutrition targets. Tracking and estimates."
+          "lead": "Fitness.",
+          "text": "Workouts, exercises, sets, loads, routines (including generated ones), exercise targets, and weigh-ins. Tracking, history, and estimates."
         },
         {
           "kind": "li",
-          "lead": "Food plans",
-          "text": "— what you enter when setting up a plan: the daily calorie needs of other people in your household (labelled Person 1, Person 2, and so on) and any allergies you mention for them, budget and currency, shopping area, chosen stores, pantry, equipment, restrictions, and preferences; plus the recipes created for your plans and your grocery checkmarks. Used to build your plan and shopping list."
+          "lead": "Nutrition.",
+          "text": "Meals, food searches, scanned barcodes, custom foods, meal photos, saved meals, and nutrition targets. Tracking and estimates."
         },
         {
           "kind": "li",
-          "lead": "Voice and SOLIA",
-          "text": "— your voice commands, their transcription, and your conversation with SOLIA. Used to understand and carry out your request. See \"How AI features use your information\" for how speech is transcribed. SOLIA does not store the source audio."
+          "lead": "Food plans.",
+          "text": "What you enter when setting up a plan: the daily calorie needs of other people in your household (labelled Person 1, Person 2, and so on) and any allergies you mention for them, budget and currency, shopping area, chosen stores, pantry, equipment, restrictions, and preferences; plus the recipes created for your plans and your grocery checkmarks. Used to build your plan and shopping list."
         },
         {
           "kind": "li",
-          "lead": "Location",
-          "text": "— with while-in-use permission only: when you set up a food plan, your current location, a label for your area, a search radius, and the nearby stores you choose, all stored with that plan to find stores and estimate prices. We never collect location in the background."
+          "lead": "Voice and SOLIA.",
+          "text": "Your voice commands, their transcription, and your conversation with SOLIA. Used to understand and carry out your request. See \"How AI features use your information\" for how speech is transcribed. SOLIA does not store the source audio."
         },
         {
           "kind": "li",
-          "lead": "Social and communications",
-          "text": "— follows, profile header, posts, stories and highlights, likes, comments, views, saves and shares, direct, group and business messages, reactions, read receipts, typing indicators, memberships, shared photos and videos, music you add to posts, avatars, and backgrounds. Social, messaging, group, and business features."
+          "lead": "Location.",
+          "text": "With while-in-use permission only: when you set up a food plan, your current location, a label for your area, a search radius, and the nearby stores you choose, all stored with that plan to find stores and estimate prices. We never collect location in the background."
         },
         {
           "kind": "li",
-          "lead": "Help and moderation",
-          "text": "— bug reports and suggestions (including dictated notes and the screenshots or recordings you attach) and the content and account reports you file. Support, safety, and abuse review."
+          "lead": "Social and communications.",
+          "text": "Follows, profile header, posts, stories and highlights, likes, comments, views, saves and shares, direct, group and business messages, reactions, read receipts, typing indicators, memberships, shared photos and videos, music you add to posts, avatars, and backgrounds. Social, messaging, group, and business features."
         },
         {
           "kind": "li",
-          "lead": "Purchases",
-          "text": "— your subscription plan (Standard or Pro, monthly or annual), when it started, renews or ends, upgrades, scheduled changes and cancellations, the amounts charged, your usage credit purchases, balance and expiry dates, and the references Stripe returns to us for each payment (such as customer and payment IDs and payment status). Used to provide your subscription and credits, apply usage limits, keep accounting and tax records, and prevent fraud. Your card and billing details are entered on Stripe's checkout; we never receive or store your full card number."
+          "lead": "Help and moderation.",
+          "text": "Bug reports and suggestions (including dictated notes and the screenshots or recordings you attach) and the content and account reports you file. Support, safety, and abuse review."
+        },
+        {
+          "kind": "li",
+          "lead": "Purchases.",
+          "text": "Your subscription plan (Standard or Pro, monthly or annual), when it started, renews or ends, upgrades, scheduled changes and cancellations, the amounts charged, your usage credit purchases, balance and expiry dates, and the references Stripe returns to us for each payment (such as customer and payment IDs and payment status). Used to provide your subscription and credits, apply usage limits, keep accounting and tax records, and prevent fraud. Your card and billing details are entered on Stripe's checkout; we never receive or store your full card number."
         },
         {
           "kind": "p",
           "lead": "Information about other people.",
-          "text": "Some features let you enter information about others, such as household members in a food plan or your children's ages during onboarding. Only enter it if you are allowed to share it with us, and no more than the feature needs. We use it only to provide that feature to you."
+          "text": "Some features let you enter information about others, such as household members in a food plan, and you may tell SOLIA about your partner, family, children or friends. Only share it if you are allowed to, and no more than is needed. We use it only to provide that feature to you. What you tell SOLIA about the people in your life is used only to coach you."
         },
         {
           "kind": "p",
           "lead": "Before you create an account.",
-          "text": "You can start onboarding before you sign up. Those answers, including any profile photo, are kept on your device; the only thing sent to us before sign-up is a check that your chosen username is available. When you sign up, the answers move into your account and are removed from the device. If you are already signed in, onboarding answers are saved to your account as you go."
+          "text": "Onboarding begins with a conversation with SOLIA, which you can have before you sign up. What you say in it, with your birthdate and the time you agreed to the Terms & Agreements, is sent to our servers and to the AI providers named below so that SOLIA can answer and write your Profile. It is held against your phone, using Apple's device check, and not against your name. If you do not create an account, it is deleted 7 days after you last used it. When you sign up, it moves into your account."
+        },
+        {
+          "kind": "h",
+          "text": "Your Profile"
+        },
+        {
+          "kind": "p",
+          "lead": "What it holds.",
+          "text": "Your Profile is what SOLIA knows about you: a statement for each category, written by AI from your answers and your records, and SOLIA's own analysis of you (what kind of person you are, what needs to change, and why). The analysis can include a possible health condition SOLIA has noticed in what you record, which it raises as a possibility and never as a diagnosis."
+        },
+        {
+          "kind": "p",
+          "lead": "Versions.",
+          "text": "Each time your Profile is rewritten, the earlier version is kept, so SOLIA can see how you have changed. Every version is kept until you delete it."
+        },
+        {
+          "kind": "p",
+          "lead": "SOLIA's questions.",
+          "text": "SOLIA may ask you a question of its own, usually one a day. The question, your answer, and whether you dismissed it are stored with your Profile."
+        },
+        {
+          "kind": "p",
+          "lead": "Who sees it.",
+          "text": "Only you. No other user can see your Profile. It is never shown in social features, on Ranked, in the current-status summary or in a shared report, and no Profile text is put in a notification."
+        },
+        {
+          "kind": "p",
+          "lead": "See, correct, delete.",
+          "text": "You can read your Profile in Settings → Your Profile, correct any statement, and delete any category or the whole Profile. Deleting a category deletes every stored version of it and the answers it was written from."
+        },
+        {
+          "kind": "p",
+          "lead": "A message that reads as a crisis.",
+          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA gives one fixed answer that points you to emergency help. We keep a short note that it happened, when, and the cause as you gave it, so that SOLIA can plan and coach more gently for the next 48 hours and take it into account afterwards. Nobody at SOLIA is alerted and nobody is contacted."
         },
         {
           "kind": "h",
@@ -811,28 +1003,33 @@
         },
         {
           "kind": "li",
-          "lead": "Reports, scores and AI outputs",
-          "text": "— coaching reports, current-status summaries, LifeScores, ranks, match results, and generated plans, workouts and estimates."
+          "lead": "SOLIA's decisions.",
+          "text": "Your Focus for the week and the day, the targets and dates SOLIA sets for your goals, the tasks and blocks it writes for you, and for each decision its reasons, the facts it rested on, and whether you overrode it."
         },
         {
           "kind": "li",
-          "lead": "The Coach",
-          "text": "— for subscribers, one record for each day: the guidance shown on your Home dashboard (its short card, its message and up to three suggested actions), the day's score so far, what the Coach judged applied to your day, and when it will look again and why. Also a log of each of its checks that day: what it said and judged, whether you took its earlier suggestions, and the model, provider and cost of the check. Used to show and update your guidance and to keep its cost within its limits; kept while your account is active and deleted with it."
+          "lead": "Reports, scores and AI outputs.",
+          "text": "Coaching reports, current-status summaries, LifeScores, ranks, match results, and generated plans, workouts and estimates."
         },
         {
           "kind": "li",
-          "lead": "Device and security",
-          "text": "— a random device ID kept in your device's secure storage (used to recognize a new device, which is verified with an emailed code, again every 30 days), a random notification install ID, push token, platform, timezone, app version, last-active time, IP address, and authentication and action events. Used for sessions, notifications, rate limits, and fraud and abuse prevention."
+          "lead": "The Coach.",
+          "text": "For subscribers, one record for each day: the guidance shown on your Home dashboard (its short card, its message and up to three suggested actions), the day's score so far, what the Coach judged applied to your day, and when it will look again and why. Also a log of each of its checks that day: what it said and judged, whether you took its earlier suggestions, and the model, provider and cost of the check. Used to show and update your guidance and to keep its cost within its limits; kept while your account is active and deleted with it."
         },
         {
           "kind": "li",
-          "lead": "AI usage records",
-          "text": "— for each AI request: the feature, model, token counts, and cost, never the text. We add up what you ask for (talking to SOLIA, Fitness, Nutrition, Food plans) to apply your plan's daily, weekly and monthly usage limits and to charge usage credits, and add up coaching reports and the Coach separately for their own monthly safeguard. The app shows each section's share of the month for your information. Also used for billing and abuse prevention."
+          "lead": "Device and security.",
+          "text": "A random device ID kept in your device's secure storage (used to recognize a new device, which is verified with an emailed code, again every 30 days), a random notification install ID, push token, platform, timezone, app version, last-active time, IP address, and authentication and action events. Used for sessions, notifications, rate limits, and fraud and abuse prevention."
         },
         {
           "kind": "li",
-          "lead": "Device and identity checks",
-          "text": "— when a new account is set up, Apple's App Attest confirms the request comes from a genuine copy of the app, and Apple's DeviceCheck keeps a small counter for the device so each device can set up a limited number of accounts (currently three in any 12 months). We also keep keyed one-way fingerprints (hashes) of your email address and Apple or Google account identifier, which cannot be read back as the original values. They are used only for two onboarding limits and the SOLIA Promise: the same sign-in cannot set up SOLIA again within 24 hours, the onboarding SOLIA allowance is given only once per person, so we record against the fingerprint how much of it has been used, and the SOLIA Promise refund (Terms of Service, section 14) is given only once per person, so we record against the fingerprint whether it was given."
+          "lead": "AI usage records.",
+          "text": "For each AI request: the feature, model, token counts, and cost, never the text. We add up what you ask for (talking to SOLIA, Fitness, Nutrition, Food plans) to apply your plan's daily, weekly and monthly usage limits and to charge usage credits, and add up coaching reports and the Coach separately for their own monthly safeguard. The app shows each section's share of the month for your information. Also used for billing and abuse prevention."
+        },
+        {
+          "kind": "li",
+          "lead": "Device and identity checks.",
+          "text": "When a new account is set up, Apple's App Attest confirms the request comes from a genuine copy of the app, and Apple's DeviceCheck keeps a small counter for the device so each device can start a limited number of onboarding conversations and accounts (currently three in any 12 months). We also keep keyed one-way fingerprints (hashes) of your email address and Apple or Google account identifier, which cannot be read back as the original values. They are used only for one onboarding limit and the SOLIA Promise: the same sign-in cannot set up SOLIA again within 24 hours, and the SOLIA Promise refund (Terms of Service, section 15) is given only once per person, so we record against the fingerprint whether it was given."
         },
         {
           "kind": "p",
@@ -848,53 +1045,58 @@
         },
         {
           "kind": "li",
-          "lead": "SOLIA (voice and text):",
-          "text": "what you said or typed, your conversation, and the parts of your account needed to act on it — your schedule, Templates, to-dos and tasks, and, when relevant, your goals, lifestyle and family commitments, sleep, fitness and nutrition settings, targets, recent actual schedule (including energy levels), and saved coaching reports. Speech is turned into text by your device's speech recognition (Apple's, or Google's on Android), which can process it on the device or on Apple's or Google's servers; SOLIA receives the text. If your version of the app sends a recording instead, OpenAI transcribes it on our servers."
+          "lead": "SOLIA (voice and text).",
+          "text": "What you said or typed, your conversation, and the parts of your account needed to act on it: your schedule, Templates, to-dos and tasks, and, when relevant, your goals, lifestyle and family commitments, sleep, fitness and nutrition settings, targets, recent actual schedule (including energy levels), and saved coaching reports. Speech is turned into text by your device's speech recognition (Apple's, or Google's on Android), which can process it on the device or on Apple's or Google's servers; SOLIA receives the text. If your version of the app sends a recording instead, OpenAI transcribes it on our servers."
         },
         {
           "kind": "li",
-          "lead": "Onboarding report:",
-          "text": "your intake answers, used to write your first report, Templates, and targets."
+          "lead": "Onboarding's conversation and your Profile.",
+          "text": "Each thing you say in the conversation, with the question it answers and what you said before it, so SOLIA can reply and ask the next question. At its end, the whole conversation is sent once more to write your Profile and SOLIA's analysis. After onboarding, your Profile is rewritten from your answers, your records and the earlier version."
         },
         {
           "kind": "li",
-          "lead": "Coaching reports:",
-          "text": "generated automatically on a schedule for subscribers. They use your profile details (age, sex, height, weight, constraints, dietary restrictions, lifestyle; not your name), goals, planned and actual schedule, check-ins (mood, energy, soreness, pain), workouts, meals and nutrients, sleep, to-dos, food-plan meals, and recent history. Each report's quote is chosen from a stored library of public-domain quotations, or written by SOLIA; no web search is run."
+          "lead": "SOLIA's decisions.",
+          "text": "Your Profile and analysis, your goals, your recent records and your plan, used to decide your Focus, your targets and the week's plan, and to explain a decision when you discuss it."
         },
         {
           "kind": "li",
-          "lead": "The Coach:",
-          "text": "checks a subscriber's day automatically several times a day, and again when you ask SOLIA to update your coaching guidance. Each check sends today's plan and what you recorded so far (blocks and confirmed times, tasks, meals and nutrients against the day's target, workouts and sets), last night's coaching report, your scores for the last seven days, and the Coach's earlier guidance that day; not your name. Its guidance is shown on your Home dashboard and added to that day's chat with SOLIA."
+          "lead": "Coaching reports.",
+          "text": "Generated automatically on a schedule for subscribers. They use your Profile and Focus, your profile details (age, sex, height, weight, constraints, dietary restrictions, lifestyle; not your name), goals, planned and actual schedule, check-ins (mood, energy, soreness, pain), workouts, meals and nutrients, sleep, to-dos, food-plan meals, and recent history. Each report's quote is chosen from a stored library of public-domain quotations, or written by SOLIA; no web search is run."
         },
         {
           "kind": "li",
-          "lead": "Generated workouts and exercise targets:",
-          "text": "your age, sex, height, weight, constraints and injuries, experience, focus, equipment, and up to 120 days of workout history."
+          "lead": "The Coach.",
+          "text": "Checks a subscriber's day automatically several times a day, and again when you ask SOLIA to update your coaching guidance. Each check sends today's plan and what you recorded so far (blocks and confirmed times, tasks, meals and nutrients against the day's target, workouts and sets), last night's coaching report, your Focus, the parts of your Profile that bear on the day, your scores for the last seven days, and the Coach's earlier guidance that day; not your name. Its guidance is shown on your Home dashboard and added to that day's chat with SOLIA."
         },
         {
           "kind": "li",
-          "lead": "Food plans:",
-          "text": "your profile details (not your name, username, or bio), fitness settings, recent weigh-ins, nutrition targets, your schedule for the planning period, logged meals, recent plans, everything you entered to set up the plan, and candidate recipes. Grocery prices are researched by a web search that receives your currency, shopping-area name, store names and addresses, and the shopping list (ingredients and amounts), but not your name or exact location."
+          "lead": "Generated workouts and exercise targets.",
+          "text": "Your age, sex, height, weight, constraints and injuries, experience, focus, equipment, and up to 120 days of workout history."
         },
         {
           "kind": "li",
-          "lead": "Meal photos:",
-          "text": "the photo, your description, candidate foods (which can include your custom foods), and a pseudonymous identifier for abuse prevention."
+          "lead": "Food plans.",
+          "text": "Your profile details (not your name, username, or bio), fitness settings, recent weigh-ins, nutrition targets, your schedule for the planning period, logged meals, recent plans, everything you entered to set up the plan, and candidate recipes. Grocery prices are researched by a web search that receives your currency, shopping-area name, store names and addresses, and the shopping list (ingredients and amounts), but not your name or exact location."
         },
         {
           "kind": "li",
-          "lead": "Barcodes and custom foods:",
-          "text": "the product's label information, or the food name, servings and values you entered. An estimate made for a packaged product contains no personal information and is added to SOLIA's shared food catalog, so other users who scan the same barcode see it. To fill in the nutrients of a food you logged, its name and candidate entries from the food databases may be sent."
+          "lead": "Meal photos.",
+          "text": "The photo, your description, candidate foods (which can include your custom foods), and a pseudonymous identifier for abuse prevention."
+        },
+        {
+          "kind": "li",
+          "lead": "Barcodes and custom foods.",
+          "text": "The product's label information, or the food name, servings and values you entered. An estimate made for a packaged product contains no personal information and is added to SOLIA's shared food catalog, so other users who scan the same barcode see it. To fill in the nutrients of a food you logged, its name and candidate entries from the food databases may be sent."
         },
         {
           "kind": "p",
           "lead": "Providers.",
-          "text": "Talking to SOLIA uses Anthropic, with OpenAI as the backup. The Coach, whether it checks automatically or because you asked SOLIA to update your coaching guidance, uses OpenAI, with Anthropic as the backup. Coaching reports, your onboarding report and first plan, food plans (including the grocery-price web search), generated workouts, and barcode and custom-food estimates use OpenAI, with Anthropic as the backup; Anthropic can run the grocery-price web search in that role. Meal photos, exercise target suggestions and filling in a logged food's nutrients use OpenAI only, and OpenAI transcribes any recording sent to our servers. A backup is used only when the main provider reports an outage or a billing problem. SOLIA does not opt API data into model training. Providers may keep requests for a limited period under their API terms, for example for abuse and safety monitoring."
+          "text": "Onboarding's conversation, your Profile and SOLIA's analysis use Anthropic. Talking to SOLIA uses Anthropic, with OpenAI as the backup. The Coach, whether it checks automatically or because you asked SOLIA to update your coaching guidance, uses OpenAI, with Anthropic as the backup. Coaching reports, your first plan, food plans (including the grocery-price web search), generated workouts, and barcode and custom-food estimates use OpenAI, with Anthropic as the backup; Anthropic can run the grocery-price web search in that role. Meal photos, exercise target suggestions and filling in a logged food's nutrients use OpenAI only, and OpenAI transcribes any recording sent to our servers. A backup is used only when the main provider reports an outage or a billing problem. SOLIA does not opt API data into model training. Providers may keep requests for a limited period under their API terms, for example for abuse and safety monitoring."
         },
         {
           "kind": "p",
           "lead": "Automated decisions.",
-          "text": "AI produces plans, targets, scores, and match results, and some of them change your account automatically (see the Terms of Service, section 6). None of them has a legal or similarly significant effect on you. You can edit what they set, and you can ask us at privacy@getsolia.com to have a person review an outcome."
+          "text": "SOLIA decides your Focus, the targets and dates for your goals, and your plan, and AI produces scores and match results. Some of these change your account automatically (see the Terms of Service, section 6). Each decision shows its reasons and the facts it rested on. You can discuss a decision with SOLIA, which changes it for a new fact, override it, or edit what it set. None of them has a legal or similarly significant effect on you, and you can ask us at privacy@getsolia.com to have a person review an outcome."
         },
         {
           "kind": "h",
@@ -959,24 +1161,33 @@
         },
         {
           "kind": "li",
-          "lead": "Current-status summary:",
-          "text": "an AI-written summary of your recent progress and goals. It appears on your social profile (to everyone who can view it) and on your Ranked profile, which anyone signed in to SOLIA can open. It is on by default; turn it off in Settings → Privacy → Current status."
+          "lead": "Your Profile",
+          "text": "is seen by you alone (see \"Your Profile\")."
         },
         {
           "kind": "li",
+          "lead": "Current-status summary.",
+          "text": "An AI-written summary of your recent progress, written from your recorded days only and never from your Profile. It appears on your social profile (to everyone who can view it) and on your Ranked profile, which anyone signed in to SOLIA can open. It is on by default; turn it off in Settings → Privacy → Current status."
+        },
+        {
+          "kind": "li",
+          "lead": "Posts and stories.",
           "text": "Stories leave the feed after 24 hours unless you add them to a highlight; posts and highlights stay until you delete them. People who can see a post or story can save it, download it to their device, or share it outside SOLIA, and you can see who viewed your stories."
         },
         {
           "kind": "li",
+          "lead": "Messages.",
           "text": "Direct messages are visible to their two participants. Group and business content is visible to the relevant members. A disappearing message can be saved by the person who receives it."
         },
         {
           "kind": "li",
+          "lead": "Ranked.",
           "text": "The Ranked ladder and Ranked profiles, which anyone signed in can view, show your username, avatar, rank, tier, scores, and match results, not the underlying details of your day."
         },
         {
           "kind": "li",
-          "text": "Push notifications can appear on your lock screen."
+          "lead": "Notifications.",
+          "text": "Push notifications can appear on your lock screen. They never contain text from your Profile."
         },
         {
           "kind": "h",
@@ -984,58 +1195,63 @@
         },
         {
           "kind": "li",
-          "lead": "Active account:",
-          "text": "data is kept while needed for the account, history, shared features, security, and the purposes above."
+          "lead": "Active account.",
+          "text": "Data is kept while needed for the account, history, shared features, security, and the purposes above."
         },
         {
           "kind": "li",
-          "lead": "Account deletion:",
-          "text": "the in-app Delete account flow (Settings → Account Management) removes the authentication record and account-owned profile, schedule, to-dos and tasks, fitness, nutrition, food plans and private recipes, social, scores, coaching reports, the Coach's records, subscription and usage credit, and storage data. Deletion ends any subscription and its renewals, and unused credits are lost (see the Terms of Service). You can also contact privacy@getsolia.com; we may require identity verification."
+          "lead": "Account deletion.",
+          "text": "The in-app Delete account flow (Settings → Account Management) removes the authentication record and your Profile (every version, your answers and SOLIA's analysis and decisions), account-owned profile details, schedule, to-dos and tasks, fitness, nutrition, food plans and private recipes, social, scores, coaching reports, the Coach's records, subscription and usage credit, and storage data. Deletion ends any subscription and its renewals, and unused credits are lost (see the Terms of Service). You can also contact privacy@getsolia.com; we may require identity verification."
         },
         {
           "kind": "li",
-          "lead": "One-to-one messages:",
-          "text": "deleting either participant's account deletes the entire private one-to-one thread and pair background for both participants, including messages the other participant sent in that thread."
+          "lead": "A conversation with no account.",
+          "text": "An onboarding conversation that never became an account is deleted 7 days after it was last used."
         },
         {
           "kind": "li",
-          "lead": "Shared groups and businesses:",
-          "text": "a group or business with remaining members survives. Ownership transfers to a remaining member; the departing user's membership and account-linked content are removed, and exact account identifiers embedded in surviving records are cleared or scrubbed. A group or business with no remaining member may be deleted."
+          "lead": "One-to-one messages.",
+          "text": "Deleting either participant's account deletes the entire private one-to-one thread and pair background for both participants, including messages the other participant sent in that thread."
         },
         {
           "kind": "li",
-          "lead": "Other-user and safety records:",
-          "text": "another user's match-history row may remain without a live link to the deleted profile. A moderation report filed by another user may remain for safety review; the deleted account ID is removed and replaced with a random deletion-specific correlation key."
+          "lead": "Shared groups and businesses.",
+          "text": "A group or business with remaining members survives. Ownership transfers to a remaining member; the departing user's membership and account-linked content are removed, and exact account identifiers embedded in surviving records are cleared or scrubbed. A group or business with no remaining member may be deleted."
         },
         {
           "kind": "li",
-          "lead": "Delayed cleanup and revocation:",
-          "text": "deleted direct or group-message media, pair backgrounds, and group avatars or backgrounds can leave a service-only cleanup item containing the storage path and retry metadata. Cleanup is delayed at least 24 hours and runs only after SOLIA's current reference checks find no live product reference. Apple accounts can leave a service-only revocation item containing the former account ID, Apple refresh token, and retry metadata until Apple confirms revocation. These restricted work items are retained until successfully processed and are not available to app users."
+          "lead": "Other-user and safety records.",
+          "text": "Another user's match-history row may remain without a live link to the deleted profile. A moderation report filed by another user may remain for safety review; the deleted account ID is removed and replaced with a random deletion-specific correlation key."
         },
         {
           "kind": "li",
-          "lead": "Voice transcripts and your conversation with SOLIA:",
-          "text": "you have one chat with SOLIA per day, the same from every tab, and the text of what you said or typed and SOLIA's replies (including the Coach's messages) is stored with that day's schedule. There is no Clear button: earlier days open read-only from the chat's date button (Earlier chats), and inside an earlier day, Delete this day's chat removes that day's conversation; your schedule does not change. Chats are kept until you delete them this way or delete your account. A conversation that belongs to one page, such as setting targets, food-plan preferences or a help request, can be cleared on that page. Separately, a log of each request to SOLIA (what you said or typed and SOLIA's reply) is kept for 30 days to diagnose problems, then deleted. SOLIA never stores the audio. A per-request usage record (model, token counts, cost) is kept without the text for usage limits, credits, billing, and abuse prevention."
+          "lead": "Delayed cleanup and revocation.",
+          "text": "Deleted direct or group-message media, pair backgrounds, and group avatars or backgrounds can leave a service-only cleanup item containing the storage path and retry metadata. Cleanup is delayed at least 24 hours and runs only after SOLIA's current reference checks find no live product reference. Apple accounts can leave a service-only revocation item containing the former account ID, Apple refresh token, and retry metadata until Apple confirms revocation. These restricted work items are retained until successfully processed and are not available to app users."
         },
         {
           "kind": "li",
-          "lead": "Payment records:",
+          "lead": "Voice transcripts and your conversation with SOLIA.",
+          "text": "You have one chat with SOLIA per day, the same from every tab, and the text of what you said or typed and SOLIA's replies (including the Coach's messages) is stored with that day's schedule. There is no Clear button: earlier days open read-only from the calendar the chat's date button opens, and inside an earlier day, Delete this day's chat removes that day's conversation; your schedule does not change. Chats are kept until you delete them this way or delete your account. A conversation that belongs to one page, such as setting targets, food-plan preferences or a help request, can be cleared on that page. Separately, a log of each request to SOLIA (what you said or typed and SOLIA's reply) is kept for 30 days to diagnose problems, then deleted. SOLIA never stores the audio. A per-request usage record (model, token counts, cost) is kept without the text for usage limits, credits, billing, and abuse prevention."
+        },
+        {
+          "kind": "li",
+          "lead": "Payment records.",
           "text": "Stripe keeps its records of your payments under its own terms and the law. Payment records that tax and accounting law requires us to keep, such as receipts and invoices, are kept for the period that law sets (in Canada, generally six years), even after you delete your account, and are used for nothing else."
         },
         {
           "kind": "li",
-          "lead": "Kept after deletion:",
-          "text": "the keyed fingerprints described under \"Device and identity checks\", with the time of the last onboarding report, how much of the onboarding SOLIA allowance was used and whether the SOLIA Promise refund (Terms of Service, section 14) was given, are kept after you delete your account, so that deleting and re-creating an account cannot be used to get around those onboarding limits or to claim the SOLIA Promise twice. They are used for nothing else and are kept for as long as SOLIA has those limits. Apple keeps your device's DeviceCheck counter; we cannot erase it, and it holds no personal information. Shared catalog estimates for packaged foods contain no personal information and are not deleted."
+          "lead": "Kept after deletion.",
+          "text": "The keyed fingerprints described under \"Device and identity checks\", with the time SOLIA was last set up and whether the SOLIA Promise refund (Terms of Service, section 15) was given, are kept after you delete your account, so that deleting and re-creating an account cannot be used to get around the onboarding limit or to claim the SOLIA Promise twice. They are used for nothing else and are kept for as long as SOLIA has those limits. Apple keeps your device's DeviceCheck counter; we cannot erase it, and it holds no personal information. Shared catalog estimates for packaged foods contain no personal information and are not deleted."
         },
         {
           "kind": "li",
-          "lead": "AI providers:",
-          "text": "requests already sent to an AI provider are kept by that provider only for the limited period its API terms allow."
+          "lead": "AI providers.",
+          "text": "Requests already sent to an AI provider are kept by that provider only for the limited period its API terms allow."
         },
         {
           "kind": "li",
-          "lead": "Backups:",
-          "text": "deleted data may remain in access-restricted backups for up to about 30 days before those backups expire."
+          "lead": "Backups.",
+          "text": "Deleted data may remain in access-restricted backups for up to about 30 days before those backups expire."
         },
         {
           "kind": "h",
@@ -1051,7 +1267,7 @@
         },
         {
           "kind": "p",
-          "text": "Where a legal basis is required, we rely on contract to provide the requested service, including your subscription, usage credits and their payments; legal obligation to keep tax and accounting records; your consent for health-related information, information about other people you choose to enter, and optional microphone, camera and photo, location, and notification features; and legitimate interests for security, fraud and abuse prevention, usage limits, support, and service reliability. You can withdraw consent by removing the information, turning off the permission in your device settings, or stopping use of the feature. Scores and coaching do not make decisions with legal or similarly significant effects."
+          "text": "Where a legal basis is required, we rely on contract to provide the requested service, including your subscription, usage credits and their payments; legal obligation to keep tax and accounting records; your consent for your Profile as a whole, including the sensitive information in it, for other health-related information, for information about other people you choose to share, and optional microphone, camera and photo, location, and notification features; and legitimate interests for security, fraud and abuse prevention, usage limits, support, and service reliability. You can withdraw consent for your Profile by deleting a category or the whole Profile, and otherwise by removing the information, turning off the permission in your device settings, or stopping use of the feature. Scores and coaching do not make decisions with legal or similarly significant effects."
         },
         {
           "kind": "p",
@@ -1063,6 +1279,10 @@
         },
         {
           "kind": "li",
+          "text": "Read, correct and delete your Profile, by category or as a whole, in Settings → Your Profile."
+        },
+        {
+          "kind": "li",
           "text": "Make your account private, turn off your current-status summary, and manage notifications in Settings."
         },
         {
@@ -1071,7 +1291,7 @@
         },
         {
           "kind": "li",
-          "text": "Edit or delete your schedule, to-dos, logs, food plans, and Nutrition settings at any time, and delete an earlier day's chat with SOLIA."
+          "text": "Edit or delete your schedule, tasks, logs, food plans, and Nutrition settings at any time, and delete an earlier day's chat with SOLIA."
         },
         {
           "kind": "li",
@@ -1107,17 +1327,27 @@
       "key": "health",
       "title": "SOLIA Health & Fitness Disclaimer",
       "version": "1.0",
-      "updated": "2026-11-16",
+      "updated": "2026-11-27",
       "status": "Draft for test-cohort review. Part of the Terms of Service.",
       "blocks": [
         {
           "kind": "p",
-          "text": "SOLIA provides fitness, nutrition, food-plan, sleep, and body-weight features, including AI-generated coaching, workouts, food plans, targets, and estimates. Please read this before using them. You accept it with the Terms of Service when you agree in the app."
+          "text": "SOLIA provides fitness, nutrition, food-plan, sleep and body-weight features, including AI-generated coaching, workouts, food plans, targets and estimates, and its coaching can touch on your health and your state of mind. Please read this before using them. You accept it with the Terms of Service when you agree in the app."
         },
         {
           "kind": "p",
           "lead": "Not medical advice.",
-          "text": "SOLIA is not a medical device, and nothing in the app — including coaching reports, generated workouts and routines, exercise targets, food plans, recipes, calorie and macro targets, sleep guidance, scores, or SOLIA's replies — is medical, nutritional, dietetic, or psychological advice. Content is AI-generated and may be wrong."
+          "text": "SOLIA is not a medical device, and nothing in the app is medical, nutritional, dietetic or psychological advice. That includes your Profile and SOLIA's analysis of you, its decisions, coaching reports, generated workouts and routines, exercise targets, food plans, recipes, calorie and macro targets, sleep guidance, scores and SOLIA's replies. Content is AI-generated and may be wrong."
+        },
+        {
+          "kind": "p",
+          "lead": "What SOLIA notices about your health.",
+          "text": "SOLIA may point out a pattern in what you record and suggest that you see a doctor or a therapist. That is an observation. It is not a diagnosis, a screening or a treatment, and SOLIA can be wrong or miss something entirely. Never wait on SOLIA before seeking care, and never treat its silence as a sign that nothing is wrong."
+        },
+        {
+          "kind": "p",
+          "lead": "Not a therapist.",
+          "text": "SOLIA is not a therapist or a counsellor, and talking to it is not treatment of any kind."
         },
         {
           "kind": "p",
@@ -1147,12 +1377,12 @@
         {
           "kind": "p",
           "lead": "Not for disordered eating or medical management.",
-          "text": "SOLIA is not designed to treat, diagnose, or manage any condition, including diabetes, heart conditions, or eating disorders. If tracking food or weight negatively affects your relationship with eating, please stop using those features and seek professional support (in Canada: NEDIC — nedic.ca, 1-866-633-4220)."
+          "text": "SOLIA is not designed to treat, diagnose, or manage any condition, including diabetes, heart conditions, or eating disorders. If tracking food or weight negatively affects your relationship with eating, please stop using those features and seek professional support (in Canada: NEDIC, nedic.ca, 1-866-633-4220)."
         },
         {
           "kind": "p",
           "lead": "Emergencies.",
-          "text": "SOLIA is not monitored. If you are experiencing a medical or mental-health emergency, contact local emergency services (911 in Canada/US) immediately. In Canada, you can call or text 9-8-8 for suicide crisis support."
+          "text": "SOLIA is not monitored and is not a crisis service. If you are having a medical or mental-health emergency, contact your local emergency services (911 in Canada and the United States) immediately, or call or text 988 for suicide crisis support. If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA does not discuss it: it gives one fixed answer that points you to that help, and nobody at SOLIA is alerted or contacted."
         },
         {
           "kind": "p",
