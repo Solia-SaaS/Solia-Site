@@ -5,7 +5,7 @@
       "key": "tos",
       "title": "SOLIA Terms of Service",
       "version": "1.0",
-      "updated": "2026-11-27",
+      "updated": "2026-12-01",
       "status": "Draft for test-cohort review. Not approved for public launch while [OPERATOR LEGAL NAME] remains unresolved.",
       "blocks": [
         {
@@ -82,7 +82,7 @@
         },
         {
           "kind": "p",
-          "text": "Third-party materials and open-data downloads are governed by their identified licences. Restrictions in these Terms, including personal-use, non-commercial-use, copying, redistribution and competing-product restrictions, do not limit rights granted under those licences. The Open Food Facts-derived catalog download, including SOLIA's modifications, is offered under ODbL 1.0; its contents are subject to the licences identified with the download."
+          "text": "Third-party materials and open-data downloads are governed by their identified licences. Restrictions in these Terms, including personal-use, non-commercial-use, copying, redistribution and competing-product restrictions, do not limit rights granted under those licences. Each source and its licence is credited under Data Sources & Licenses, and any open-data download we offer carries its own licence with it."
         },
         {
           "kind": "h",
@@ -215,7 +215,7 @@
         {
           "kind": "p",
           "lead": "If you say something that sounds like a crisis.",
-          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA does not discuss it. It gives one fixed answer that points you to emergency help, and for the next 48 hours it plans and coaches more gently. Nobody at SOLIA is alerted and nobody is contacted. SOLIA is not a crisis service (section 8)."
+          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA does not discuss it. It gives one fixed answer that points you to emergency help, and it carries on exactly as before. Nobody at SOLIA is alerted and nobody is contacted. SOLIA is not a crisis service (section 8)."
         },
         {
           "kind": "h",
@@ -233,8 +233,8 @@
         },
         {
           "kind": "p",
-          "lead": "See it, correct it, delete it.",
-          "text": "You can read your Profile in the app, correct any statement in it, and delete any category or the whole Profile. Deleting a category deletes every stored version of it and the answers it was written from. A correction is used from your next coaching report."
+          "lead": "See it and correct it.",
+          "text": "You can read your Profile in the app and correct any statement in it by telling SOLIA what is true. A correction is used from your next coaching report. Parts of a Profile are not deleted on request. Deleting your account deletes your whole Profile, with every stored version of it, SOLIA's notes and the answers it was written from."
         },
         {
           "kind": "p",
@@ -290,8 +290,8 @@
         },
         {
           "kind": "p",
-          "lead": "How a plan is made.",
-          "text": "A food plan is generated from what you tell us when you set one up (household, budget, shopping area, stores, kitchen equipment, pantry, restrictions and preferences) and from your logged data. You can generate one plan for each week and revise it, within the usage limits in section 16."
+          "lead": "How it works.",
+          "text": "Food plans, recipes, shopping lists and nutrition figures are generated from what you tell us and what you log, within the usage limits in section 16."
         },
         {
           "kind": "p",
@@ -301,17 +301,17 @@
         {
           "kind": "p",
           "lead": "Other people in your plan.",
-          "text": "If you add household members (their calorie needs, and any allergies you mention for them), you confirm that you are allowed to share that information with us for planning their meals."
+          "text": "If you add details about other people, such as their calorie needs or allergies, you confirm that you are allowed to share them with us."
         },
         {
           "kind": "p",
-          "lead": "Prices and stores.",
-          "text": "Grocery prices are estimates gathered from third-party websites, and stores are found through Apple Maps. They may be wrong, unavailable or out of date. SOLIA is not affiliated with any store and does not sell groceries."
+          "lead": "Estimates and outside sources.",
+          "text": "Nutrition figures, prices and store details are estimates drawn from outside sources. They may be wrong, unavailable or out of date. SOLIA is not affiliated with any store and does not sell groceries."
         },
         {
           "kind": "p",
           "lead": "Recipes and images.",
-          "text": "The recipe library contains recipes written for SOLIA and, where credited, recipes adapted from openly licensed sources. Dish images are either AI-generated illustrations, which are labelled as such, or openly licensed photos credited on the item. Licensed material stays under its licence (section 4). Recipes created for your plans are saved privately to your account and are not shown to other users."
+          "text": "Recipes and images are made for SOLIA, generated by AI, or used under an open licence, and licensed material stays under its licence (section 4). Recipes created for your plans are private to your account."
         },
         {
           "kind": "h",
@@ -505,7 +505,7 @@
         {
           "kind": "p",
           "lead": "Where you buy.",
-          "text": "Subscriptions and usage credits are sold on SOLIA's website, and payments are processed by Stripe. Where the app links you to that checkout, you are buying from SOLIA and not from Apple. Apple is not the seller, and Apple's purchase management and refund processes do not apply. We do not receive or store your full card number."
+          "text": "Subscriptions and usage credits are sold on SOLIA's website, and payments are processed by our payment processor. Where the app links you to that checkout, you are buying from SOLIA and not from Apple. Apple is not the seller, and Apple's purchase management and refund processes do not apply. We do not receive or store your full card number."
         },
         {
           "kind": "p",
@@ -628,7 +628,7 @@
         {
           "kind": "p",
           "lead": "What they are not.",
-          "text": "Credits are a usage balance with SOLIA only. They are not cash, have no cash value, cannot be transferred, sold or exchanged, cannot pay for a subscription, and are not OpenAI's, Anthropic's or any other provider's credits."
+          "text": "Credits are a usage balance with SOLIA only. They are not cash, have no cash value, cannot be transferred, sold or exchanged, cannot pay for a subscription, and are not credits with any AI provider or other company."
         },
         {
           "kind": "p",
@@ -661,39 +661,31 @@
         },
         {
           "kind": "p",
-          "text": "The Service depends on third parties, including:"
+          "text": "The Service depends on other companies' services and on data from other sources. They do things such as:"
         },
         {
           "kind": "li",
-          "text": "Supabase, for hosting;"
+          "text": "hosting the Service and storing your data;"
         },
         {
           "kind": "li",
-          "text": "OpenAI and Anthropic, for AI processing and web search;"
+          "text": "AI processing and web search, which means what you say, type or log is sent to outside AI providers to produce SOLIA's replies, plans and reports;"
         },
         {
           "kind": "li",
-          "text": "Apple, for sign-in, device checks, maps, music previews, notifications and app distribution;"
+          "text": "sign-in, device checks, maps, music previews, notifications and email;"
         },
         {
           "kind": "li",
-          "text": "Google, for sign-in and email delivery;"
+          "text": "payments;"
         },
         {
           "kind": "li",
-          "text": "Expo, for notification routing;"
+          "text": "nutrition data, recipes and images."
         },
         {
-          "kind": "li",
-          "text": "Stripe, for payments;"
-        },
-        {
-          "kind": "li",
-          "text": "Open Food Facts, government and national food composition tables, published research and manufacturers' product labels, for nutrition data, credited under Data Sources & Licenses;"
-        },
-        {
-          "kind": "li",
-          "text": "Wikimedia, for recipe images."
+          "kind": "p",
+          "text": "Which companies we use for each of these can change as the Service changes. The current ones, and what each receives, are named in the Privacy Policy under \"Who receives your information\"; the sources of nutrition data are credited under Data Sources & Licenses. Apple's own terms for the App are in section 25."
         },
         {
           "kind": "p",
@@ -711,7 +703,7 @@
         {
           "kind": "p",
           "lead": "Email.",
-          "text": "We send sign-in and device verification codes and notices about your account and subscription, such as linking a sign-in method, payment receipts and renewals, or deleting your account. Receipts may come from Stripe on our behalf. We do not send marketing email from the app."
+          "text": "We send sign-in and device verification codes and notices about your account and subscription, such as linking a sign-in method, payment receipts and renewals, or deleting your account. Receipts may come from our payment processor on our behalf. We do not send marketing email from the app."
         },
         {
           "kind": "h",
@@ -868,7 +860,7 @@
       "key": "privacy",
       "title": "SOLIA Privacy Policy",
       "version": "1.0",
-      "updated": "2026-11-27",
+      "updated": "2026-12-01",
       "status": "Draft for test-cohort use. Not approved for public launch while [OPERATOR LEGAL NAME] remains unresolved.",
       "blocks": [
         {
@@ -975,7 +967,7 @@
         {
           "kind": "p",
           "lead": "Versions.",
-          "text": "Each time your Profile is rewritten, the earlier version is kept, so SOLIA can see how you have changed. Every version is kept until you delete it."
+          "text": "Each time your Profile is rewritten, the earlier version is kept, so SOLIA can see how you have changed. Every version is kept until you delete your account."
         },
         {
           "kind": "p",
@@ -989,13 +981,13 @@
         },
         {
           "kind": "p",
-          "lead": "See, correct, delete.",
-          "text": "You can read your Profile in Settings → Your Profile, correct any statement, and delete any category or the whole Profile. Deleting a category deletes every stored version of it and the answers it was written from."
+          "lead": "See and correct.",
+          "text": "You can read your Profile in Settings → Your Profile and correct any statement by telling SOLIA what is true. Parts of a Profile are not deleted on request: SOLIA keeps what you tell it, and its own dated notes, so it can coach you. Deleting your account deletes your whole Profile, with every stored version, note and answer."
         },
         {
           "kind": "p",
           "lead": "A message that reads as a crisis.",
-          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA gives one fixed answer that points you to emergency help. We keep a short note that it happened, when, and the cause as you gave it, so that SOLIA can plan and coach more gently for the next 48 hours and take it into account afterwards. Nobody at SOLIA is alerted and nobody is contacted."
+          "text": "If something you write or say to SOLIA reads as a risk to your life or someone else's, SOLIA gives one fixed answer that points you to emergency help. The message stays in that conversation, marked as having had that answer. It changes nothing else SOLIA does, and no separate note of it is kept. Nobody at SOLIA is alerted and nobody is contacted."
         },
         {
           "kind": "h",
@@ -1279,7 +1271,7 @@
         },
         {
           "kind": "li",
-          "text": "Read, correct and delete your Profile, by category or as a whole, in Settings → Your Profile."
+          "text": "Read and correct your Profile in Settings → Your Profile. Your Profile is deleted, as a whole, when you delete your account."
         },
         {
           "kind": "li",
